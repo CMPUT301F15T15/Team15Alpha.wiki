@@ -11,3 +11,8 @@ USER:
 * User should be able to change their nickname (This is not their username. The original username is permanent and tied to a singular user. A nickname is the publicly available moniker)
 * User should be able to search through a list of available skills in their location. 
 * User should be able to post 
+
+ADMIN:
+* Admin should be able to do everything a user can, but for any user in the system
+* Admin should be able to delete user accounts
+* Admin should be able to approve new skills
