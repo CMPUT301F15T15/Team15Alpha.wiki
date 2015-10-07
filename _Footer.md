@@ -7,6 +7,15 @@ Well, this app is for _you_!
 
 
 ##__PERKS__
-* Some things are just too hard, why don't you delegate them to others?
+* Free signup for those aged under 100!
 * A __FANTASTIC__ trading system; complete with offering and requesting!
+* Some things are just too hard, why don't you delegate them to others?
+* Feeling bored? Why don't you offer your services? (and learn something new!)
 * A rating system for those people who lie about their _skillz_!
+
+# Unnecessary Code
+`Life yourLife = new Life();
+yourLife.add(new Skillz(), 'Pizazz');
+assertTrue(yourLife.isComplete() == TRUE)`
+
+###YES!
