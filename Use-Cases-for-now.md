@@ -8,6 +8,7 @@ USER:
 * User should be able to set their location 
 * User should be able to change their email
 * User should be able to change their password 
+* User should be able to reset a lost password
 * User should be able to change their nickname (This is not their username. The original username is permanent and tied to a singular user. A nickname is the publicly available moniker)
 * User should be able to search through a list of available skills in their location. 
 * User should be able to post 
