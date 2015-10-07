@@ -14,8 +14,8 @@ Well, this app is for _you_!
 * A rating system for those people who lie about their _skillz_!
 
 ### Unnecessary Code
-`Life yourLife = new Life();
-yourLife.add(new Skillz(), 'Pizazz');
-assertTrue(yourLife.isComplete() == TRUE)`
+`Life yourLife = new Life();`
+`yourLife.add(new Skillz(), 'Pizazz');`
+`assertTrue(yourLife.isComplete() == TRUE);`
 
 #YES!
