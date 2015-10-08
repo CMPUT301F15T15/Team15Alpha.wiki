@@ -7,25 +7,29 @@ Dates should be added soon.
 ## Skillz 1:
 * Users can create accounts
 * Users can login
-* A database exists
+* A database exists for users
 * The app should now be persistent
 
 ## Skillz 2:
 * Users can communicate with one another
+* A database exists for _skillz_
 * Users have an inventory
 
 ## Skillz 3:
+* The _skill_ database now holds a pre-defined list of _skillz_
 * Users can offer or request a _skill_
 * Users can edit their profile
 * Admin now exist
 * Admin can remove profiles
-* Admin supervise new content
+* Admin supervise _new_ content
   (skill names and profile names)
 
 ## Skillz 4:
-* Users can trade _skillz_
-* Users can upload Images or Videos
-* Admin must accept newly uploaded images/videos
+* Users can initiate trades
+* Users can favorite/follow other users
+* Users can block other users
+* Users can upload Images and/or Videos
+* Admin must approve newly uploaded images/videos
 
 ## Mad Skillz 5(!IMPORTANT!):
 * Users can create accounts.
