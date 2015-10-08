@@ -27,6 +27,13 @@
 #Trade with friends
 
 1. Users should be able to initiate a trade with a friend, consisting of one of their own skills to trade for 0 or more of the friend's skills.
+1. Users should be notified of trades initiated with them by other users.
+1. Users should be able to accept or decline a trade, and if declined, offer a counter trade.
+1. Users should be able to edit or delete trades that they initiated.
+1. Users should be notified if both parties accept a trade, and the notification should contain all relevant information to carry out the trade.
+1. Users should be able to browse all past and current trades including them, including those that were not completed.
+
+#Offline behavior
 
 USER:
 
