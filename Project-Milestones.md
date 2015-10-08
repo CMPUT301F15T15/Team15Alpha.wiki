@@ -63,9 +63,3 @@ They are now separated from the use cases.
 
 # Extra Skillz (Important for our vision)
 * I'm at a loss
-
-| Header 1      | Header 2      | Header 3 |
-| ------------- |:-------------:| --------:|
-| col 3 is      | right-aligned | $1600    |
-| col 2 is      | centered      |   $12    |
-| zebra stripes | are neat      |    $1    |
