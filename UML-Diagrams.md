@@ -5,6 +5,7 @@
 | :-------------: |
 | - profile : Profile |
 | - skillz : ArrayList<Skill> |
+
 | ------------------------------------------------------ |
 | + void createAccount(String username, String password) |
 | + Boolean isAccountCreated() |
