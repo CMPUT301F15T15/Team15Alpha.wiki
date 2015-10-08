@@ -25,16 +25,23 @@ Dates should be added soon.
 ## Skillz 4:
 * Users can trade _skillz_
 * Users can upload Images or Videos
+* Admin must accept newly uploaded images/videos
 
 ## Mad Skillz 5(!IMPORTANT!):
 * Users can create accounts.
 * Users can login
 * Users can create _skillz_
 * Users can trade _skillz_
+* Users can delete/remove their _skillz_
 
 ## Skillz 6:
+* Users rate _skillz_ for difficulty(public) after a trade
+* Users rate other users for performance of a _skill_(personal) after a trade
 
 ## Skillz 7:
+* Users have levels
+* Users have trading experience
+* _Skillz_ are placed in Tiers defined by their difficulty rating
 
 ## Skillz 8:
 
@@ -43,7 +50,4 @@ Dates should be added soon.
 ## Mad Skillz 10(!IMPORTANT!):
 
 # Extra Skillz (Important for our vision)
-* Rating
-* Lvls
-* Tiers of Skillz(Based on Rating)
 * 
