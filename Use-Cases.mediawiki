@@ -13,7 +13,7 @@
 |-
 | ''Basic Flow:''
  1. User selects “Browse Skills” from the main menu. 
- 2. System returns scrollable list of all skills.
+ 2. System returns scrollable list of all skillz.
  3. User selects the “Add Skill” button next to a desired skill.
  4. Skill is added to the User’s profile. 
  5. User selects “Profile”
@@ -45,7 +45,7 @@
 | ''Basic Flow:''
  1. User navigates to “Profile”.
  2. User selects “Edit Skill List”.
- 3. System returns list of editable skills. Each has a personalized 
+ 3. System returns list of editable skillz. Each has a personalized 
     “Description”.
  4. User inputs the new desired string into a “Description”.
  5. System saves the new description.
