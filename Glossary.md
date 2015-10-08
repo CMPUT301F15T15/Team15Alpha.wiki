@@ -6,7 +6,10 @@ for reference for now: The glossary entries should specify sources that are rele
 * A person who uses the app to communicate, trade and offer up their own skills to other users. 
 
 #### Admin 
-* A person who manages the application. 
+* A person who manages the application. An admin is also a user.
+
+#### System
+* The automated infrastructure of the application. Provides navigation framework, returns search results, updates UI  and changes profile information pending user input. 
 
 #### Nickname 
 * A user has a public nickname that they can change as they please. This is what other users see when they search for people with the available skills they want. 
