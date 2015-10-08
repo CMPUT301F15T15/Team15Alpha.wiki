@@ -169,7 +169,7 @@
 |-
 | ''Exceptions:'' None 
 |-
-| '''Qualities: ''  System should respond within two seconds to User constraints.
+| ''Qualities: ''  System should respond within two seconds to User constraints.
 |-
 |''Constraints: '' User must have at least one skill in profile to sort their inventory, either by category or text query. User must have accessed the database with internet connectivity at least once.
 |- 
