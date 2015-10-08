@@ -64,20 +64,8 @@ They are now separated from the use cases.
 # Extra Skillz (Important for our vision)
 * I'm at a loss
 
-<td>
-<tr>
-Header 1
-</tr>
-<tr>
-Header 2
-</tr>
-</td>
-<br>
-<td>
-<tr>
-Element 1
-</tr>
-<tr>
-Element 2
-</tr>
-</td>
+| Header 1      | Header 2      | Header 3 |
+| ------------- |:-------------:| --------:|
+| col 3 is      | right-aligned | $1600    |
+| col 2 is      | centered      |   $12    |
+| zebra stripes | are neat      |    $1    |
