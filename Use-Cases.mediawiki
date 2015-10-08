@@ -257,7 +257,7 @@
 . 
 |- 
 |}
-===Offline Behavior===
+==Offline Behavior==
 
 {| 
 |-
@@ -341,7 +341,7 @@
 |- 
 |}
 
-===Configuration===
+==Configuration==
 {| 
 |-
 | align="left" style="background:#f0f0f0;"|'''1. ConfigureProfileDetails'''
