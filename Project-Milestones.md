@@ -3,26 +3,31 @@ The general layout of how our project should progress.
 Mad Skillz define major milestones.
 
 Dates should be added soon.
+I realize now, that I may have put things that were not use cases in here.
+They are now separated from the use cases.
 
 ## Skillz 1:
 * Users can create accounts
 * Users can login
+
 * A database exists for users
 * The app should now be persistent
 
 ## Skillz 2:
 * Users can communicate with one another
-* A database exists for _skillz_
 * Users have an inventory
 
+* A database exists for _skillz_
+
 ## Skillz 3:
-* The _skill_ database now holds a pre-defined list of _skillz_
 * Users can offer or request a _skill_
 * Users can edit their profile
-* Admin now exist
 * Admin can remove profiles
 * Admin supervise _new_ content
   (skill names and profile names)
+
+* Admin now exist
+* The _skill_ database now holds a predefined list of _skillz_
 
 ## Skillz 4:
 * Users can initiate trades
@@ -45,13 +50,16 @@ Dates should be added soon.
 ## Skillz 7:
 * Users have levels
 * Users have trading experience
+
 * _Skillz_ are placed in Tiers defined by their difficulty rating
 
-## Skillz 8:
+## Mad Skillz 8(!IMPORTANT!):
+* Users have the full experience of what the Skillz have to offer
 
-## Skillz 9:
+* App is now mildly RPG-esque
+* User Database holds all user information (Profile)
+* _Skillz_ Database holds all _skillz_ ever created that still exist
 
-## Mad Skillz 10(!IMPORTANT!):
 
 # Extra Skillz (Important for our vision)
-* 
+* I'm at a loss
