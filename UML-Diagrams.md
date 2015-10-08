@@ -2,9 +2,10 @@
 ## Classes
 
 | __USER__  |
-| ------------- |
-|   |
-| ------------- |
+| :------------- |
+| - profile : Profile |
+| - skillz : ArrayList<Skill> |
+| :------------- |
 | + void createAccount(String username, String password) |
 | + Boolean isAccountCreated() |
 | + void makeSkillz(String skill_name, Picture image) |
