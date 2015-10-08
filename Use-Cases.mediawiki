@@ -45,7 +45,8 @@
 | ''Basic Flow:''
  1. User navigates to “Profile”.
  2. User selects “Edit Skill List”.
- 3. System returns list of editable skills. Each has a personalized “Description”.
+ 3. System returns list of editable skills. Each has a personalized 
+    “Description”.
  4. User inputs the new desired string into a “Description”.
  5. System saves the new description.
 |-
@@ -80,7 +81,8 @@
  2. System returns profile
  3. User is able to scroll through the profile.
  4. User selects a skill with a small preview of information.
- 5. System returns the full view of a skill, with its category, difficulty, and custom User description.
+ 5. System returns the full view of a skill, with its category, 
+    difficulty, and custom User description.
 |-
 | ''Exceptions:'' None 
 |-
@@ -135,7 +137,8 @@
 |''Basic Flow: ''
  1. User adds a skill following the “Add/Remove” use case.
  2. System updates User’s inventory.
- 3. System arranges skills by predefined types (ex: Cook Dinner and Bake Cake under Food category)
+ 3. System arranges skills by predefined types (ex: Cook Dinner
+    and Bake Cake under Food category)
  4. User’s skills are arranged by type for easy navigation.
 |-
 | ''Exceptions:'' None 
