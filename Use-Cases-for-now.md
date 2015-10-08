@@ -15,8 +15,7 @@ USER:
 1.  User should be able to post
 
 ADMIN:
-
-1.  Admin should be able to do everything a user can, but for any user in the system
-1.  Admin are users themselves and have their own profiles
-1.  Admin should be able to delete user accounts
-1.  Admin should be able to approve new skills
+ Admin should be able to do everything a user can, but for any user in the system
+ Admin are users themselves and have their own profiles
+ Admin should be able to delete user accounts
+ Admin should be able to approve new skills
