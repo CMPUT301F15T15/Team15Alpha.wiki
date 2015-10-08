@@ -178,8 +178,83 @@
 |- 
 |}
 
+==Browse Friends' Inventories==
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''1. BrowseFriendInventory'''
+|-
+|
+''Participating Actors: '' User, Friend(Another User)<br>
+''Goal: ''  To browse the inventories of friends<br>
+''Trigger: ''  Press ‘Inventory’ in a friend’s profile<br>
+''Precondition: ''  Have an account. Have a friend.<br>
+''Postcondition: ''  See all of a friend’s publicly visible skills<br>
+
+|-
+|''Basic Flow: ''
+ 1. Press the ‘Inventory’ tab in a friend’s profile
+ 2. System displays that friend’s inventory
+ 3. A scrollbar allows the User to view all their friend’s skills
+ 4. A friend’s inventory has been browsed
+|-
+| ''Exceptions:''  None. (A friend must have an account, which must have an inventory)
+|-
+| ''Qualities:''  System responds within two seconds for an inventory.
+|-
+| ''Constraints:''   A User must have a friend. A friend must have publicly available skills for them to be viewed. 
+|- 
+|}
 
 
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''2. FilterFriendByCategory'''
+|-
+|
+''Participating Actors: '' User, Friend(Another User)<br>
+''Goal: ''  To browse/filter Friend’s inventory by category<br>
+''Trigger: ''  Select ‘category’ in the drop-down menu<br>
+''Precondition: ''  User is currently viewing Friend’s inventory<br>
+''Postcondition: ''  Friend’s skills will be filtered by category<br>
 
+|-
+|''Basic Flow: ''
+ 1. Select ‘category’ in the drop-down menu
+ 2. System removes all non-pertinent skills from the viewing area
+ 3. Friend’s inventory is now filtered by category
+|-
+| ''Exceptions:''  None. 
+|-
+| ''Qualities:''  System filter response should be immediate, as all pertinent skill data was already available
+|-
+| ''Constraints:''   Use only Friend’s publicly available skills.
+. 
+|- 
+|}
 
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''3. FilterFriendByText'''
+|-
+|
+''Participating Actors: '' User, Friend(Another User)
+''Goal: ''  To browse/filter Friend’s inventory by text query
+''Trigger: ''  Enter a String in the search box
+''Precondition: ''  User is currently viewing Friend’s inventory
+''Postcondition: ''  Friend’s skills will be filtered by a string
 
+|-
+|''Basic Flow: ''
+Enter a String in the search box
+System removes all non-matching skills from the viewing area
+Friend’s inventory is now filtered by text
+|-
+| ''Exceptions:''  None. 
+|-
+| ''Qualities:''  System filter response should be immediate, as all pertinent skill data was already available
+|-
+| ''Constraints:''   Use only Friend’s publicly available skills.
+. 
+|- 
+|}
