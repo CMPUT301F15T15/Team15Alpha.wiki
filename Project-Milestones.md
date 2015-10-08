@@ -63,3 +63,20 @@ They are now separated from the use cases.
 
 # Extra Skillz (Important for our vision)
 * I'm at a loss
+
+<td>
+<tr>
+Header 1
+</tr>
+<tr>
+Header 2
+</tr>
+</td>
+<td>
+<tr>
+Element 1
+</tr>
+<tr>
+Element 2
+</tr>
+</td>
