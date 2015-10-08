@@ -257,6 +257,89 @@
 . 
 |- 
 |}
+===Offline Behavior===
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''1. InventoryChangesOffline'''
+|-
+|
+''Participating Actors: '' User <br>
+''Goal: '' Make inventory changes while offline that will be pushed the next time they are online<br>
+''Trigger: '' The internet was just made available to this app<br>
+''Precondition: ''  Inventory changes were made while offline<br>
+''Postcondition: ''  The external database is up-to-date with the User’s changes<br>
+|-
+|''Basic Flow: ''
+ 1. User makes an inventory change following steps of “Add/Remove” use case
+ 2. The system recognizes an internet connection
+ 3. The system pushes changes to the database
+ 4. The external database is up-to-date with the User’s changes
+|-
+|''Exceptions: '' None
+|-
+|''Qualities:''  Should occur as quickly as possible, before any other internet interactions
+|-
+|''Constraints:''  Can only occur when the internet is available
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''1. TradeRequestsOffline'''
+|-
+|
+''Participating Actors:''  User<br>
+''Goal:''  Able to make trade requests while offline that will be sent to another User when online<br>
+''Trigger:''  User creates a trade request, the internet is made available<br>
+''Precondition:''  Has a friend to trade with.<br>
+''Postcondition:''  A trade request is stored until internet connectivity<br>
+|-
+|''Basic Flow:''
+ 1. User initiates a trade with a friend following steps of “Trade with Friend” use case
+ 2. The trade request is stored until the system recognizes an internet connection
+ 3. The system pushes changes to the database
+ 4. The external database is up-to-date with the User’s changes
+|-
+|''Exceptions: '' None
+|-
+|''Qualities:''  Trade request needs to be submitted to the friend as soon as internet connectivity is reached.
+|-
+|''Constraints:'' The User has viewed a friend’s inventory at least once while connected to the internet.
+|- 
+|}
+
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''1. BrowseFriendOffline'''
+|-
+|
+''Participating Actors: '' User<br>
+''Goal: ''  Able to browse the inventories of friends that they previously looked at while offline.<br>
+''Trigger: '' User has logged out and enter a friend’s name they have loaded the inventory for previously in the search bar.<br>
+''Precondition: ''  Inventories of friends were looked as and browsed and stored in memory<br>
+''Postcondition: ''  No changes or initial trade offers can be made until online again<br>
+|-
+|''Basic Flow: ''
+ 1. Enter a friend name in the search box
+ 2. Friend’s profile is now displayed at the same state it was last viewed at
+ 3. Press the ‘Inventory’ tab in a friend’s profile
+ 4. Inventory of all of friend’s skills is now displayed
+|-
+|''Exceptions: '' 
+ 1. Friend name not found
+ 1.1 System displays error
+ 1.2 System stays at step 1<br>
+ 3. Inventory hasn’t been loaded before for that friend so isn’t available offline
+ 3.1 System displays page not found error
+ 3.2 System stays at step 3
+|-
+|''Qualities:''  Should occur as quickly as possible, before any other interactions
+|-
+|''Constraints:'' Can only occur if the friend’s profile and inventory has previously been viewed and stored in memory
+|- 
+|}
 
 ===Configuration===
 {| 
