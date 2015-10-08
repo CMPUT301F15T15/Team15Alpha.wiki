@@ -81,8 +81,8 @@
  2. System returns profile
  3. User is able to scroll through the profile.
  4. User selects a skill with a small preview of information.
- 5. System returns the full view of a skill, with its category, difficulty and 
-    custom User description.
+ 5. System returns the full view of a skill, with its category, difficulty,  
+    and custom User description.
 |-
 | ''Exceptions:'' None 
 |-
