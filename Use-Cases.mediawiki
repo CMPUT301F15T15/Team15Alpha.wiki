@@ -1,0 +1,31 @@
+==Inventory==
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''1. AddRemoveSkills'''
+|-
+|
+ '''Participating Actors:'''  User, System
+ '''Goal:'''  User can add or remove skills to their profile from the system database.
+ '''Trigger:'''  Select ‘Add Skill’ or ‘Edit Skill List’ on the profile. 
+ '''Precondition:'''  The User must have connected online to the database at least once.
+ '''Postcondition:'''  The User’s inventory of skills is modified to reflect desired changes.
+|-
+| '''Basic Flow:'''
+ 1. User selects “Browse Skills” from the main menu. 
+ 2. System returns scrollable list of all skills.
+ 3. User selects the “Add Skill” button next to a desired skill.
+ 4. Skill is added to the User’s profile. 
+ 5. User selects “Profile”
+ 6. User selects “Edit Skill List”.
+ 7. The editable skill list is given. 
+ 8. User selects “Remove Skill” for an unwanted skill. 
+ 9. Skill is removed.
+|-
+| '''Exceptions:''' None
+|-
+| '''Qualities:'''  System should respond within 2 seconds. 
+|-
+| '''Constraints:'''  A User must have accessed the public database with internet connectivity at least once to add a skill, and must have at least once skill to remove. 
+|- 
+|}
