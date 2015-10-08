@@ -17,9 +17,14 @@ Dates should be added soon.
 ## Skillz 3:
 * Users can offer or request a _skill_
 * Users can edit their profile
+* Admin now exist
+* Admin can remove profiles
+* Admin supervise new content
+  (skill names and profile names)
 
 ## Skillz 4:
 * Users can trade _skillz_
+* Users can upload Images or Videos
 
 ## Mad Skillz 5(!IMPORTANT!):
 * Users can create accounts.
@@ -29,7 +34,6 @@ Dates should be added soon.
 
 ## Skillz 6:
 
-
 ## Skillz 7:
 
 ## Skillz 8:
@@ -38,3 +42,8 @@ Dates should be added soon.
 
 ## Mad Skillz 10(!IMPORTANT!):
 
+# Extra Skillz (Important for our vision)
+* Rating
+* Lvls
+* Tiers of Skillz(Based on Rating)
+* 
