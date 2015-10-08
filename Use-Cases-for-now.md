@@ -1,6 +1,7 @@
 //We'll get rid of this page later but here is a list of all use cases we currently have
 
 #TEMPLATE!
+
 |Use Case Name| |
 |Participating Actors| |
 |Goal| |
