@@ -9,15 +9,24 @@
 1. User skills should be listed in a hierarchy of types for easy discovery.
 1. User should be able to easily search for relevant skills without complicated navigation, and add them to their profile.
 
-#Following
+#Friends
 
-1. Users are able to follow, unfollow and block other users.
-1.  User should be able to upload a picture to serve of their avatars. User should also be able to change this picture.
-1.  User should be able to set the location and contact information that appears on their profile.
+1. Users are able to add and remove friends.
+1. Users are able to block other users.
+1. User should be able to upload a picture to serve of their avatars. User should also be able to change this picture.
+1. User should be able to set the location and contact information that appears on their profile.
 1. Users are able to browse the profiles of other users including friends.
 
 #Browse Inventories
 
+1. Users are able to browse the inventories of their friends.
+1. Users are able to search/browse the inventories of their friends by category.
+1. Users are able to search/browse the inventories of their friends by textual query.
+1. Users are able to view any publicly shared skills from their friends.
+
+#Trade with friends
+
+1. Users should be able to initiate a trade with a friend, consisting of one of their own skills to trade for 0 or more of the friend's skills.
 
 USER:
 
