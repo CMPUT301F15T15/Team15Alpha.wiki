@@ -51,12 +51,12 @@
  5. System saves the new description.
 |-
 | ''Exceptions:'' 
- 1. 3 User inputs profanity or vulgarity. 
- 2. 3.1 System prompts User to make changes to input.
- 3. 3.2 System stays at step 3.
- 4. 3 User inputs a description that is too long.
- 5. 3.1 System prompts User to make changes to input.
- 6. 3.2 System stays at step 3.  
+ 3 User inputs profanity or vulgarity. 
+ 3.1 System prompts User to make changes to input.
+ 3.2 System stays at step 3. <br>
+ 3 User inputs a description that is too long.
+ 3.1 System prompts User to make changes to input.
+ 3.2 System stays at step 3.  
 |-
 | ''Qualities:'' Text should immediately appear in the editable text box. . 
 |-
@@ -238,17 +238,16 @@
 | align="left" style="background:#f0f0f0;"|'''3. FilterFriendByText'''
 |-
 |
-''Participating Actors: '' User, Friend(Another User)
-''Goal: ''  To browse/filter Friend’s inventory by text query
-''Trigger: ''  Enter a String in the search box
-''Precondition: ''  User is currently viewing Friend’s inventory
-''Postcondition: ''  Friend’s skills will be filtered by a string
-
+''Participating Actors: '' User, Friend(Another User)<br>
+''Goal: ''  To browse/filter Friend’s inventory by text query<br>
+''Trigger: ''  Enter a String in the search box<br>
+''Precondition: ''  User is currently viewing Friend’s inventory<br>
+''Postcondition: ''  Friend’s skills will be filtered by a string<br>
 |-
 |''Basic Flow: ''
-Enter a String in the search box
-System removes all non-matching skills from the viewing area
-Friend’s inventory is now filtered by text
+ 1. Enter a String in the search box
+ 2. System removes all non-matching skills from the viewing area
+ 3. Friend’s inventory is now filtered by text
 |-
 | ''Exceptions:''  None. 
 |-
@@ -256,5 +255,87 @@ Friend’s inventory is now filtered by text
 |-
 | ''Constraints:''   Use only Friend’s publicly available skills.
 . 
+|- 
+|}
+
+===Configuration===
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''1. ConfigureProfileDetails'''
+|-
+|
+''Participating Actors: '' Profile(primary), User <br>
+''Goal: ''  The Profile changes nickname, password and email<br>
+''Trigger: ''  Press ‘Edit Profile’ in settings<br>
+''Precondition: ''  The User must have an existing account<br>
+''Postcondition: ''  On success, the User is prompted to change nickname, password and email. <br>
+|-
+|''Basic Flow: ''
+ 1. User presses ‘Edit Profile’
+ 2. User presses ‘Change Nickname’
+ 3. System prompts User for String
+ 4. Nickname is changed
+ 5. User presses ‘Change Password’
+ 6. System prompts User for Current Password
+ 7. System prompts User for String
+ 8. Password is changed
+ 9. User presses ‘Change E-mail Address’
+ 10. System prompts User for String
+ 11. E-mail is changed
+|-
+|''Exceptions: '' 
+ 3 New nickname string is too long
+ 3.1 System displays error
+ 3.2 System stays at step 3<br>
+ 6.Wrong password entered
+ 6.1 System displays error
+ 6.2 System stays at step 6<br>
+ 7. New password string is too long
+ 7.1 System displays error
+ 7.2 System stays at step 7<br>
+ 10. New email string is too long
+ 10.1 System displays error
+ 10.2 System stays at step 10
+ 10.a New email string is not a valid e-mail
+ 10.1a System displays error
+ 10.2a System stays at step 10
+|-
+| ''Qualities:''  System responds immediately and all changes are persistent, whether online or not.
+|-
+| ''Constraints:''   Must eventually update the main User database.
+. 
+|- 
+|}
+
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''2. ResetPassword'''
+|-
+|
+''Participating Actors: '' Profile(primary), User<br>
+''Goal: ''  Reset a lost password<br>
+''Trigger: ''  Press ‘Forgot password?’<br>
+''Precondition: ''  User must have an account<br>
+''Postcondition: ''  Password must be changed.<br>
+|-
+|''Basic Flow: ''
+ 1. User presses ‘Forgot password?’ at login screen
+ 2. System sends User current password by e-mail
+ 3. System prompts User for Current Password
+ 4. System prompts User for String
+ 5. Password is changed
+|-
+|''Exceptions: '' 
+ 3. Wrong password entered
+ 3.1 System displays error
+ 3.2 System returns to login screen (at step 1)<br>
+ 4. New password string is too long
+ 4.1 System displays error
+ 4.2 System stays at step 4
+|-
+| ''Qualities:''  System responds immediately and all changes are persistent.
+|-
+| ''Constraints:''  Must update the main User database, User must have access to e-mail.
 |- 
 |}
