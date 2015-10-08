@@ -1,5 +1,13 @@
 //We'll get rid of this page later but here is a list of all use cases we currently have
 
+#TEMPLATE!
+|Use Case Name| |
+|Participating Actors| |
+|Goal| |
+|Trigger| |
+|Precondition| |
+|Postcondition| |
+
 #Inventory
 
 1. User should be able to add and remove skills from the database to their profile.
