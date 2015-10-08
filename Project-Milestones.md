@@ -72,6 +72,7 @@ Header 1
 Header 2
 </tr>
 </td>
+<br>
 <td>
 <tr>
 Element 1
