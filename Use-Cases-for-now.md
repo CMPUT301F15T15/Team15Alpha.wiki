@@ -33,24 +33,19 @@
 1. Users should be notified if both parties accept a trade, and the notification should contain all relevant information to carry out the trade.
 1. Users should be able to browse all past and current trades including them, including those that were not completed.
 
+#Photographs of Items
+
+1. Users should be able to attach, view, delete and retake photos of a skill. These photos are optional.
+1. Admins want users pictures to be under 64K.
+1. Users should be able to enable or disable automatic photograph downloads.
+
 #Offline behavior
 
-USER:
+1. Users should be able to make inventory changes while offline, which will be pushed the next time they are online.
+1. Users should be able to initiate trades while offline, which will be pushed the next time they are online.
+1. Users should be able to browse the inventories of friends that they previously looked at while offline.
 
-1.  User should be able to create an account with a unique username and password
+#Configuration
 
-
-1.  User should be able to make a request of the administration to add a new skill to the database
-
-1.  User should be able to change their password
-1.  User should be able to reset a lost password
-1.  User should be able to change their nickname (This is not their username. The original username is permanent and tied to a singular user. A nickname is the publicly available moniker)
-1.  User should be able to search through a list of available skills in their location.
-1.  User should be able to post
-
-ADMIN:
-
-1.  Admin should be able to do everything a user can, but for any user in the system
-1.  Admin are users themselves and have their own profiles
-1.  Admin should be able to delete user accounts
-1.  Admin should be able to approve new skills
+1.  User should be able to change their nickname, password and email.
+1.  User should be able to reset a lost password.
