@@ -22,3 +22,6 @@ for reference for now: The glossary entries should specify sources that are rele
 
 <h4 align="center">Skillz</h4>
 <p align="center">An awesome misuse of the plural for Skill.</p>
+
+<h4 align="center">Browse</h4>
+<p align="center">To look through a list of skills or User profiles</p>
