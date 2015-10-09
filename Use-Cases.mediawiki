@@ -178,6 +178,128 @@
 |- 
 |}
 
+==Friends==
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''1. AddRemoveFriend'''
+|-
+|
+''Participating Actors: '' User A, User B, System<br>
+''Goal: ''  Able to add and remove friends<br>
+''Trigger: ''  Select “add friend” or “remove friend” in Profile of friend selected<br>
+''Precondition: ''  Connection to internet and currently viewing a profile of a friend or non-friend<br>
+''Postcondition: ''  New friend request is sent if adding and list of User’s friends is updated<br>
+|-
+|''Basic Flow: ''
+ 1. User A is viewing profile of User B
+ 2. User A selects “add friend”
+ 3. System forwards request to User B
+ 4. System displays pop-up message to User A that a request has been sent
+ 5. System displays pop-up message to User B for next time they’re online
+ 6. User B selects “accept friend request” or “decline”
+ 7.a If “accept friend request” selected: 
+ 7.a.1 System updates both Users’ lists of “My Friends”
+ 7.a.2 2 System sends notification to User A “Friend request accepted”
+ 7.a.3 User A can view User B’s full profile and User B can view User A’s full profile
+ 7.b If “decline”:   
+ 7.b.1  System removes “add friend” option on that User B’s profile for User A
+ 7.b.1  System returns to 1
+ 8. User A is viewing profile of User B
+ 9. User A selects “remove friend”
+10. System updates both Users’ lists of “My Friends”
+11. User A and User B can now only view public profiles of eachother
+|-
+|''Exceptions: '' 
+ 2. User B is already a friend of User A
+ 2.1 System ignores friend request and returns to 1
+
+ 9. User B is not a friend of User A
+ 9.1 System ignores delete request and returns to 8.
+|-
+|''Qualities:''  System should respond within two seconds to User constraints.
+|-
+|''Constraints:'' User must have at least one skill in profile to sort their inventory, either by category or text query. User must have accessed the database with internet connectivity at least once.
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''2. AddChangeProfileAvatar'''
+|-
+|
+''Participating Actors:''  Profile(primary), User<br>
+''Goal: '' Able to add and change avatar picture<br>
+''Trigger: '' Select “add friend” or “remove friend” in Profile of friend selected<br>
+''Precondition: '' The User must have an existing account<br>
+''Postcondition: '' New or altered picture is displayed on User profile<br>
+|-
+|''Basic Flow: ''
+ 1. User presses ‘Edit Profile’
+ 2. User presses ‘Edit Picture’
+ 3. System prompts User to upload a picture
+ 4. Avatar is updated/added
+|-
+|''Exceptions: '' 
+ 3. Picture size exceeds limit
+ 3.1 System displays error message and remains at 3
+|-
+|''Qualities:''  System should accept common picture file types (.jpg, .img, ect…) up to size 2MB
+|-
+|''Constraints:'' Users must have internet connectivity to add/change avatar picture.
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''3. BlockUser'''
+|-
+|
+''Participating Actors: '' User A, User B<br>
+''Goal: '' User A is able to block User B<br>
+''Trigger: '' Select “Block” of User B<br>
+''Precondition: '' User A must have an existing account and be logged in with internet connection.<br>
+''Postcondition: '' User B no longer has access to any of User A’s profile information and cannot interact with User A through the Skillz application.<br>
+|-
+|''Basic Flow: ''
+ 1. User A selects “Block User” from User B’s profile view
+ 2. User B should no longer be able to view or interact with User A
+|-
+|''Exceptions: '' 
+ 1.  User B is already blocked
+ 1.1 System displays error message and remains at 3
+|-
+|''Qualities:''  System should respond within 2 seconds to User block request
+|-
+|''Constraints:'' Users must have internet connectivity and be logged in.
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''5. BrowseFriendProfile'''
+|-
+|
+'Participating Actors: ''  User  <br>
+''Goal: ''  Able to browse the profiles of other users including friends <br>
+Trigger:  User selects “Browse Skillz Users” <br>
+''Precondition: ''  User must have an internet connection <br>
+''Postcondition: ''  User can scroll through and view all profiles of other Users <br>
+|-
+|''Basic Flow: ''
+ 1. User selects “Browse Skillz Users” 
+ 2. All User names, avatars, key skills are now displayed
+ 3. User selects individual Users to view profile
+|-
+|''Exceptions: '' None
+|-
+|''Qualities:''  System should respond within 2 seconds to User block request
+|-
+|''Constraints:''  Users must have internet connectivity
+|- 
+|}
+
+
 ==Browse Friends' Inventories==
 
 {| 
@@ -257,6 +379,72 @@
 . 
 |- 
 |}
+
+==Photographs of Skills
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''1. DisablePhotoDownloads'''
+|-
+|
+''Participating Actors: ''  User<br>
+''Goal: ''  Disable photo downloads and manually choose inventory photos to download.<br>
+''Trigger: ''  Turn automatic photo downloads “Off” in settings menu<br>
+''Precondition: ''  User must have an existing account and be logged in.<br>
+''Postcondition: ''  On success, inventory photos have individual button options on them to download.<br>
+|-
+|''Basic Flow: ''
+ 1. User clicks on “settings” from main screen
+ 2. User switches automatic photo downloads off
+ 3. System no longer automatically shows images
+|-
+|''Exceptions: '' None
+|-
+|''Qualities:''  Must be persistent
+|-
+|''Constraints:''  None
+|- 
+|}
+
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''2. ActionsForPhotos'''
+|-
+|
+''Participating Actors: ''  User<br>
+''Goal: ''  Attach/View/Delete/Retake photo of a skill<br>
+''Trigger: ''  Click on the photo of a skill<br>
+''Precondition: ''  User must have an existing account and be logged in. A skill must be visible.<br>
+''Postcondition: ''  On success, the photo is replaced/enlarged/gone.<br>
+|-
+|''Basic Flow: ''
+ 1. User clicks on a skill photo
+ 2. System displays an enlarged photo
+ 3. User selects ‘Delete’
+ 4. System removes photo and replaces it with a grey rectangle
+ 5. User selects ‘Attach’
+ 6. System prompts User for a photo in memory
+ 7. System displays new photo, enlarged
+ 8. User selects ‘Retake’
+ 9. System opens a photo app
+ 10.User takes a photo
+ 11. System displays new photo, enlarged
+|-
+|''Exceptions: ''
+ 6. Invalid photo type
+ 6.1 System notifies the user that they chose an invalid photo
+ 6.2 System returns to step 6
+|-
+|''Qualities:''  Other User’s photos of skillz must load within 5 seconds.
+Uploaded photos should be persistent (stored in database)
+|-
+|''Constraints:''  Photo must be under 64KB
+
+|- 
+|}
+
+
 ==Offline Behavior==
 
 {| 
