@@ -622,11 +622,11 @@ Trigger:  User selects “Browse Skillz Users” <br>
 | align="left" style="background:#f0f0f0;"|'''7. EditTradeRequest'''
 |-
 |
-''Participating Actors: '' User, friend of user
-''Goal: '' User edits a trade they initiated with a friend
-''Trigger: '' A user clicks the “Edit” button while viewing a trade which is currently in progress.
-''Precondition: '' User must have an existing account and be logged in. User must have a friend. User must have had a trade initiated with them. User must be online.
-''Postcondition: '' The trade offer is edited in the user’s account, as well as updated in the database and the friend’s account.
+''Participating Actors: '' User, friend of user <br>
+''Goal: '' User edits a trade they initiated with a friend<br>
+''Trigger: '' A user clicks the “Edit” button while viewing a trade which is currently in progress.<br>
+''Precondition: '' User must have an existing account and be logged in. User must have a friend. User must have had a trade initiated with them. User must be online.<br>
+''Postcondition: '' The trade offer is edited in the user’s account, as well as updated in the database and the friend’s account.<br>
 
 |-
 |Basic Flow:
