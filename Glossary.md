@@ -2,7 +2,7 @@ for reference for now: The glossary entries should specify sources that are rele
 
 //Very vague glossary of terms right now. To be fleshed out with more terms as needed
 
-#### <span float="left">User</span>  <span float="right">A</span> 
+#### <span align="center">User</span>
 * person who uses the app to communicate, trade and offer up their own skills to other users. 
 
 #### Admin 
