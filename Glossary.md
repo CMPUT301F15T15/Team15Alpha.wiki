@@ -2,7 +2,8 @@ for reference for now: The glossary entries should specify sources that are rele
 
 //Very vague glossary of terms right now. To be fleshed out with more terms as needed
 
-#### <span float="left">User</span>  <span float="right">A person who uses the app to communicate, trade and offer up their own skills to other users. </span>
+#### <span float="left">User</span>  <span float="right">A</span> 
+* person who uses the app to communicate, trade and offer up their own skills to other users. 
 
 #### Admin 
 * A person who manages the application. An admin is also a user.
