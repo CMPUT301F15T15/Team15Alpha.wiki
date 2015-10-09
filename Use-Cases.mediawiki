@@ -699,6 +699,42 @@ Trigger:  User selects “Browse Skillz Users” <br>
 |- 
 |}
 
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''7. BrowseTradeHistory'''
+|-
+|
+''Participating Actors: '' User <br>
+''Goal: '' User browses all past and current trades involving them<br>
+''Trigger: '' User clicks “View trades” button on the main menu.<br>
+''Precondition: '' User must have an existing account and be logged in<br>
+''Postcondition: '' The user has seen a list of their past and current trades.<br>
+
+|-
+|Basic Flow:
+ 1. System displays a list of all past and current trades, starting with 
+    current trades and clearly separating the two categories.
+ 2. User views list
+ 3. User optionally clicks on a trade
+ 3.1. System opens new view containing trade information
+ 3.2. User optionally does things to the trade
+ 3.3. User clicks back button
+ 3.4 Goto 1
+ 4. User presses back button
+ 5. System returns to previous screen
+|-
+|''Exceptions: '' 
+ 1. User has no trades
+ 1.1 System informs user that they have not been in a trade
+ 1.2 User dismisses message
+ 1.3 System returns to previous screen
+|-
+|''Qualities:'' None. 
+|-
+|''Constraints:''  None
+|- 
+|}
+
 
 ==Photographs of Skills==
 
