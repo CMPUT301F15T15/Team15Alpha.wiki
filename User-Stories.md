@@ -35,8 +35,7 @@
 
 #Photographs of Items
 
-1. Users should be able to attach, view, delete and retake photos of a skill. These photos are optional.
-1. Admins want users pictures to be under 64K.
+1. Users should be able to attach, view, delete and retake photos of a skill. These photos are optional. User pictures are to be under 64K.
 1. Users should be able to enable or disable automatic photograph downloads.
 
 #Offline behavior
