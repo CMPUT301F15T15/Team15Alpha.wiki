@@ -295,34 +295,7 @@
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''2. AddChangeProfileAvatar'''
-|-
-|
-''Participating Actors:''  Profile(primary), User<br>
-''Goal: '' Able to add and change avatar picture<br>
-''Trigger: '' Select “add friend” or “remove friend” in Profile of friend selected<br>
-''Precondition: '' The User must have an existing account<br>
-''Postcondition: '' New or altered picture is displayed on User profile<br>
-|-
-|''Basic Flow: ''
- 1. User presses ‘Edit Profile’
- 2. User presses ‘Edit Picture’
- 3. System prompts User to upload a picture
- 4. Avatar is updated/added
-|-
-|''Exceptions: '' 
- 3. Picture size exceeds limit
- 3.1 System displays error message and remains at 3
-|-
-|''Qualities:''  System should accept common picture file types (.jpg, .img, ect…) up to size 2MB
-|-
-|''Constraints:'' Users must have internet connectivity to add/change avatar picture.
-|- 
-|}
-
-{| 
-|-
-| align="left" style="background:#f0f0f0;"|'''3. BlockUser'''
+| align="left" style="background:#f0f0f0;"|'''2. BlockUser'''
 |-
 |
 ''Participating Actors: '' User A, User B<br>
@@ -347,7 +320,7 @@
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''4. SetChangeLocationContactInfo'''
+| align="left" style="background:#f0f0f0;"|'''3. SetChangeLocationContactInfo'''
 |-
 |
 ''Participating Actors: '' User<br> 
@@ -378,7 +351,7 @@
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''5. BrowseFriendProfile'''
+| align="left" style="background:#f0f0f0;"|'''4. BrowseFriendProfile'''
 |-
 |
 ''Participating Actors: ''  User  <br>
@@ -967,5 +940,32 @@ Uploaded photos should be persistent (stored in database)
 | ''Qualities:''  System responds immediately and all changes are persistent.
 |-
 | ''Constraints:''  Must update the main User database, User must have access to e-mail.
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''3. AddChangeProfileAvatar'''
+|-
+|
+''Participating Actors:''  Profile(primary), User<br>
+''Goal: '' Able to add and change avatar picture<br>
+''Trigger: '' Select “add friend” or “remove friend” in Profile of friend selected<br>
+''Precondition: '' The User must have an existing account<br>
+''Postcondition: '' New or altered picture is displayed on User profile<br>
+|-
+|''Basic Flow: ''
+ 1. User presses ‘Edit Profile’
+ 2. User presses ‘Edit Picture’
+ 3. System prompts User to upload a picture
+ 4. Avatar is updated/added
+|-
+|''Exceptions: '' 
+ 3. Picture size exceeds limit
+ 3.1 System displays error message and remains at 3
+|-
+|''Qualities:''  System should accept common picture file types (.jpg, .img, ect…) up to size 2MB
+|-
+|''Constraints:'' Users must have internet connectivity to add/change avatar picture.
 |- 
 |}
