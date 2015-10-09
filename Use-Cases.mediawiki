@@ -277,6 +277,37 @@
 
 {| 
 |-
+| align="left" style="background:#f0f0f0;"|'''4. SetChangeLocationContactInfo'''
+|-
+|
+''Participating Actors: '' User<br> 
+''Goal: ''User is able to add/change their location and contact information<br>
+''Trigger: '' User selects “Browse Skillz Users”<br>
+''Precondition: '' User must have an internet connection<br>
+''Postcondition: '' On success, the User is prompted to change location and contact details.<br>
+|-
+|''Basic Flow: ''
+ 1. User selects “Edit Profile” 
+ 2. User selects “Set/Change Location”
+ 3. System prompts User for a string
+ 4. Location is changed
+ 5. User selects “Change Contact Information”
+ 6. System prompts User for a string
+ 7. Contact information is updated
+|-
+|''Exceptions: ''
+ 3.  Location not found
+ 3.1 System displays error message
+ 3.2 System remains at 3
+|-
+|''Qualities:''  System should respond within 2 seconds to User block request. Uploaded photos should be persistent (stored in database)
+|-
+|''Constraints:''  Users must have internet connectivity and be logged in. Location verification for valid entries that exist only are allowed.
+|- 
+|}
+
+{| 
+|-
 | align="left" style="background:#f0f0f0;"|'''5. BrowseFriendProfile'''
 |-
 |
@@ -379,6 +410,222 @@ Trigger:  User selects “Browse Skillz Users” <br>
 . 
 |- 
 |}
+
+==Trade With Friends==
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''1. InitiateTradeWithFriend'''
+|-
+|
+''Participating Actors: '' User, Friend of user<br>
+''Goal: '' User initiates a trade with one of their friends, consisting of one of their own skills and zero or more of their friends’ skills.<br>
+''Trigger: '' Select “Initiate trade” from a friend’s profile or inventory.<br>
+''Precondition: '' User must have an existing account and be logged in. User must have at least one friend.<br>
+''Postcondition: '' On success, a new trade request is initiated with the selected friend and skills.<br>
+
+|-
+|''Basic Flow: ''
+ 1. User clicks an “Initiate trade” button
+ 2. System prompts the user to select one of their skills to trade
+ 3. User selects a skill
+ 4. System prompts the user to select 0 or more of the friend’s skills to trade for
+ 5. User selects 0 or more skills
+ 6. System creates trade request
+|-
+|''Exceptions: ''
+ 2. User has no skills
+ 2.1 System notifies the user that they have no skill and cannot trade
+ 2.2 System leaves trading mode
+|-
+|''Qualities:''  Interface for selecting multiple skills should be intuitive. System should respond immediately since it will send the information to the server in the background once possible.
+|-
+|''Constraints:''  User must have skills in order to initiate a trade
+|- 
+|}
+
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''2. NotifiedOfTradeRequest'''
+|-
+|
+''Participating Actors: '' User, Friend of user<br>
+''Goal: '' User is notified of of any trade initiated with them by a friend<br>
+''Trigger: '' A friend initiates a trade with a user<br>
+''Precondition: '' User must have an existing account and be logged in. User must have a friend.<br>
+''Postcondition: '' The user has been notified of the trade request.<br>
+|-
+|''Basic Flow: ''
+ 1. Friend of user initiates a trade with user
+ 2. System notifies user of trade request
+ 3. User feels notified
+|-
+|''Exceptions: '' None
+|-
+|''Qualities:'' Notifications should be sent the next time the user is online if they currently are not.
+|-
+|''Constraints:''  None
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''3. AcceptTradeRequest'''
+|-
+|
+''Participating Actors: '' User, Friend of user
+''Goal: '' User accepts a trade request.
+''Trigger: '' A user clicks the “Accept” button while viewing a trade.
+''Precondition: '' User must have an existing account and be logged in. User must have a friend. User must have had a trade initiated with them. User must be online.
+''Postcondition: '' The user has accepted a trade request.
+|-
+|''Basic Flow:''
+ 1. User clicks “Accept” button.
+ 2. System confirms that trade has been accepted by the user.
+ 3. System returns to previous screen.
+|-
+|''Exceptions: '' None
+|-
+|''Qualities:'' Notification should be dismissable, but remain persistent in the background until deleted.
+|-
+|''Constraints:''  None
+|- 
+|}
+
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''4. DeclineTradeRequest'''
+|-
+|
+''Participating Actors: '' User, Friend of user<br>
+''Goal: '' User declines a trade request.<br>
+''Trigger: '' A user clicks the “Decline” button while viewing a trade.<br>
+''Precondition: '' User must have an existing account and be logged in. User must have a friend. User must have had a trade initiated with them. User must be online.<br>
+''Postcondition: '' The user has declined a trade request.<br>
+|-
+|''Basic Flow:''
+ 1. User clicks “Decline” button.
+ 2. System confirms that trade has been declined by the user.
+ 3. System returns to previous screen.
+|-
+|''Exceptions: '' None
+|-
+|''Qualities:'' None
+|-
+|''Constraints:''  None
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''5. CounterTradeRequest'''
+|-
+|
+''Participating Actors: '' User, Friend of user<br>
+''Goal: '' User creates a counter offer for a trade request.<br>
+''Trigger: '' A user clicks the “Counter offer” button while viewing a trade.<br>
+''Precondition: '' User must have an existing account and be logged in. User must have a friend. User must have had a trade initiated with them. User must be online.<br>
+''Postcondition: '' The user has created a counter offer for a trade request.<br>
+
+|-
+|''Basic Flow:''
+ 1. User clicks “Counter offer” button.
+ 2. System allows the user to select zero or more of their skills to use as a counter trade
+ 3. User picks zero or more of their skills
+ 4. System confirms that counter offer has been created.
+ 5. System returns to previous screen.
+|-
+|''Exceptions: '' None
+|-
+|''Qualities:'' None
+|-
+|''Constraints:''  None
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''6. DeleteTradeRequest'''
+|-
+|
+''Participating Actors: '' User, friend of user<br>
+''Goal: '' User deletes a trade they initiated with a friend<br>
+''Trigger: '' A user clicks the “Delete” button while viewing a trade which is currently in progress.<br>
+''Precondition: '' User must have an existing account and be logged in. User must have a friend. User must have had a trade initiated with them. User must be online.<br>
+''Postcondition: '' The trade offer is deleted from the user’s account, as well as from the friend’s account.<br>
+|-
+|Basic Flow:
+ 1. User clicks “Delete” button
+ 2. System asks user to confirm deletion
+ 3. User either confirms or denies deletion
+ 3.1.  If deletion was denied, system returns to previous screen.
+ 4. System deletes trade
+ 5. System informs user that trade was deleted.
+|-
+|''Exceptions: '' None
+|-
+|''Qualities:'' None
+|-
+|''Constraints:''  None
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''6. DeleteTradeRequest'''
+|-
+|
+''Participating Actors: '' User, friend of user
+''Goal: '' User edits a trade they initiated with a friend
+''Trigger: '' A user clicks the “Edit” button while viewing a trade which is currently in progress.
+''Precondition: '' User must have an existing account and be logged in. User must have a friend. User must have had a trade initiated with them. User must be online.
+''Postcondition: '' The trade offer is edited in the user’s account, as well as updated in the database and the friend’s account.
+
+|-
+|Basic Flow:
+ 1. User clicks “Edit” button while viewing a trade
+ 2. System opens view where user can change skills proposed for trade
+ 3. User optionally makes changes to trade
+ 4. User clicks “Submit” button
+ 5. System updates trade, saving the new version in the database and updating the 
+    trade on the friend’s profile as well.
+ 6. Systems returns to previous screen
+|-
+|''Exceptions: '' 
+ 4. User cancels edits
+ 4.1. System returns to previous screen without modifying trade
+|-
+|''Qualities:'' None
+|-
+|''Constraints:''  None
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''6. SuccessfulTradeRequest'''
+|-
+|
+''Participating Actors: '' User, friend of user<br>
+''Goal: '' Both users involved in a trade are notified when they both accept.<br>
+''Trigger: '' Both users involved in a trade accept the trade.<br>
+''Precondition: '' User must have an existing account and be logged in. User must have a friend. User must have had a trade initiated with them. User must be online.<br>
+''Postcondition: '' User has been notified of the accepted trade.<br>
+|-
+|Basic Flow:
+ 1. System notifies user that a trade has been accepted by both users involved.
+ 2. User dismisses notification
+|-
+|''Exceptions: '' None
+|-
+|''Qualities:'' If the user is not online when the friend accepts the trade, they will be notified when they are next online.
+|-
+|''Constraints:''  None
+|- 
+|}
+
 
 ==Photographs of Skills==
 
