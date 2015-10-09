@@ -7,8 +7,8 @@ Summary of goals:
 * The app should now be persistent
 
 Use Cases required to complete goals:
--User creates an account on the app
--User logs in to an account on the app
+* User creates an account on the app
+* User logs in to an account on the app
 
 ## Skillz step 2:
 Summary of goals:
