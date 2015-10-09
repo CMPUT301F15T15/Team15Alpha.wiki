@@ -21,4 +21,4 @@ for reference for now: The glossary entries should specify sources that are rele
 * An action that a user can take in the real world to accomplish a goal.
 
 <h4 align="center">Skillz</h4>
-* An awesome misuse of the plural of Skill.
+* An awesome misuse of the plural for Skill.
