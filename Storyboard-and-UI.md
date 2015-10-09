@@ -1,3 +1,5 @@
+Open images in a new tab for larger size
+
 ## Storyboard: Browse skills, Add a Friend
 ![StoryBoardBrowseSkillsAddFriend](https://github.com/CMPUT301F15T15/Team15Alpha/blob/master/docs/UI-Mockups/Browse%20skills%20and%20add%20friend%20storyboard%20and%20UI%20Mock-up.png)
 
