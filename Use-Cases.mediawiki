@@ -830,7 +830,7 @@ Uploaded photos should be persistent (stored in database)
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''1. TradeRequestsOffline'''
+| align="left" style="background:#f0f0f0;"|'''2. TradeRequestsOffline'''
 |-
 |
 ''Participating Actors:''  User<br>
@@ -858,7 +858,7 @@ Uploaded photos should be persistent (stored in database)
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''1. BrowseFriendOffline'''
+| align="left" style="background:#f0f0f0;"|'''3. BrowseFriendOffline'''
 |-
 |
 ''Participating Actors: '' User<br>
