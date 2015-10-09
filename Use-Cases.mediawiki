@@ -12,8 +12,9 @@
 |-
 |Basic Flow:
  1. User opens app.
- 2. System prompts for username, email and password with message “Your username 
-    is permanent and attached to your account.”
+ 2. System prompts user to input a username, email and password 
+    along with the message “Your username is permanent and attached 
+    to your account.”
  3. User inputs string for username.
  4. User inputs string for email.
  5. User inputs string for password.
@@ -22,9 +23,9 @@
 |-
 |''Exceptions: '' 
  3. Username is already taken or contains profanity
- 3.1 System prompts user for new username 
+ 3.1 System prompts user for new username <br>
  4. Email is invalid 
- 4.1 System prompts user for new email
+ 4.1 System prompts user for new email<br>
  6. Passwords do not match
  6.1 System prompts to re-input password
 |-
@@ -55,7 +56,7 @@
 |-
 |''Exceptions: '' 
  3. Email is not associated with an account
- 3.1 System prompts user to type in valid email
+ 3.1 System prompts user to type in valid email<br>
  4. Password is incorrect
  4.1 System prompts user to type in correct email.
 |-
@@ -268,7 +269,8 @@
  7.a If “accept friend request” selected: 
  7.a.1 System updates both Users’ lists of “My Friends”
  7.a.2 2 System sends notification to User A “Friend request accepted”
- 7.a.3 User A can view User B’s full profile and User B can view User A’s full profile
+ 7.a.3 User A can view User B’s full profile and User B can view User A’s 
+       full profile
  7.b If “decline”:   
  7.b.1  System removes “add friend” option on that User B’s profile for User A
  7.b.1  System returns to 1
@@ -378,7 +380,7 @@
 | align="left" style="background:#f0f0f0;"|'''5. BrowseFriendProfile'''
 |-
 |
-'Participating Actors: ''  User  <br>
+''Participating Actors: ''  User  <br>
 ''Goal: ''  Able to browse the profiles of other users including friends <br>
 Trigger:  User selects “Browse Skillz Users” <br>
 ''Precondition: ''  User must have an internet connection <br>
@@ -496,7 +498,8 @@ Trigger:  User selects “Browse Skillz Users” <br>
  1. User clicks an “Initiate trade” button
  2. System prompts the user to select one of their skills to trade
  3. User selects a skill
- 4. System prompts the user to select 0 or more of the friend’s skills to trade for
+ 4. System prompts the user to select 0 or more of the friend’s skills 
+    to trade for
  5. User selects 0 or more skills
  6. System creates trade request
 |-
@@ -599,7 +602,8 @@ Trigger:  User selects “Browse Skillz Users” <br>
 |-
 |''Basic Flow:''
  1. User clicks “Counter offer” button.
- 2. System allows the user to select zero or more of their skills to use as a counter trade
+ 2. System allows the user to select zero or more of their skills to 
+    use as a counter trade
  3. User picks zero or more of their skills
  4. System confirms that counter offer has been created.
  5. System returns to previous screen.
@@ -641,7 +645,7 @@ Trigger:  User selects “Browse Skillz Users” <br>
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''6. DeleteTradeRequest'''
+| align="left" style="background:#f0f0f0;"|'''7. EditTradeRequest'''
 |-
 |
 ''Participating Actors: '' User, friend of user
@@ -656,8 +660,8 @@ Trigger:  User selects “Browse Skillz Users” <br>
  2. System opens view where user can change skills proposed for trade
  3. User optionally makes changes to trade
  4. User clicks “Submit” button
- 5. System updates trade, saving the new version in the database and updating the 
-    trade on the friend’s profile as well.
+ 5. System updates trade, saving the new version in the database and 
+    updating the trade on the friend’s profile as well.
  6. Systems returns to previous screen
 |-
 |''Exceptions: '' 
@@ -682,7 +686,8 @@ Trigger:  User selects “Browse Skillz Users” <br>
 ''Postcondition: '' User has been notified of the accepted trade.<br>
 |-
 |Basic Flow:
- 1. System notifies user that a trade has been accepted by both users involved.
+ 1. System notifies user that a trade has been accepted by both users 
+    involved.
  2. User dismisses notification
 |-
 |''Exceptions: '' None
@@ -798,8 +803,10 @@ Uploaded photos should be persistent (stored in database)
 ''Postcondition:''  A trade request is stored until internet connectivity<br>
 |-
 |''Basic Flow:''
- 1. User initiates a trade with a friend following steps of “Trade with Friend” use case
- 2. The trade request is stored until the system recognizes an internet connection
+ 1. User initiates a trade with a friend following steps of “Trade with 
+    Friend” use case
+ 2. The trade request is stored until the system recognizes an internet 
+    connection
  3. The system pushes changes to the database
  4. The external database is up-to-date with the User’s changes
 |-
@@ -833,7 +840,8 @@ Uploaded photos should be persistent (stored in database)
  1. Friend name not found
  1.1 System displays error
  1.2 System stays at step 1<br>
- 3. Inventory hasn’t been loaded before for that friend so isn’t available offline
+ 3. Inventory hasn’t been loaded before for that friend so isn’t available 
+    offline
  3.1 System displays page not found error
  3.2 System stays at step 3
 |-
