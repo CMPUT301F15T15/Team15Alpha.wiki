@@ -1,1 +1,1 @@
-_Welcome to the __Team15Alpha__ wiki!_
+__Welcome to the Team15Alpha wiki!__
