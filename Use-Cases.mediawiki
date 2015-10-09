@@ -272,7 +272,8 @@
  7.a.3 User A can view User B’s full profile and User B can view User A’s 
        full profile
  7.b If “decline”:   
- 7.b.1  System removes “add friend” option on that User B’s profile for User A
+ 7.b.1  System removes “add friend” option on that User B’s profile for User 
+        A
  7.b.1  System returns to 1
  8. User A is viewing profile of User B
  9. User A selects “remove friend”
