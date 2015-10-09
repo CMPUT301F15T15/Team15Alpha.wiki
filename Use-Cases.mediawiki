@@ -677,7 +677,7 @@ Trigger:  User selects “Browse Skillz Users” <br>
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''6. SuccessfulTradeRequest'''
+| align="left" style="background:#f0f0f0;"|'''8. SuccessfulTradeRequest'''
 |-
 |
 ''Participating Actors: '' User, friend of user<br>
@@ -701,7 +701,7 @@ Trigger:  User selects “Browse Skillz Users” <br>
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''7. BrowseTradeHistory'''
+| align="left" style="background:#f0f0f0;"|'''9. BrowseTradeHistory'''
 |-
 |
 ''Participating Actors: '' User <br>
