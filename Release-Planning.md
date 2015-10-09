@@ -1,4 +1,3 @@
-# Release Planning
 The general layout the major use cases and user stories that need to be done for project part 4, and what will be deferred until later for project part 5. This plan will likely evolve and will be maintained up-to-date in this wiki. 
 
 
