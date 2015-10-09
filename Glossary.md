@@ -1,25 +1,33 @@
 For reference for now and to be fleshed out with more terms as needed: The glossary entries specify sources that are relevant to the domain of this application.
 
-<h4 align="center">User</h4>
-<p align="center">A person who uses the app to communicate, trade and offer up their own skills to other users.</p>
+#### AccountName
+ * A user has only one account name that is tied to their skill information. This can be hidden from the public. Can only be set on account creation.
 
-<h4 align="center">Admin</h4> 
-<p align="center">A person who manages the application. An admin is also a user.</p>
+#### Administrator 
+ * A user who manages the application. Responsible for adding or removing unique skills from the skill database.
 
-<h4 align="center">System</h4>
-<p align="center">The automated infrastructure of the application. Provides navigation framework, returns search results, updates UI and changes profile information pending user input.</p>
+#### Browse
+ * To look through a list of skills or User profiles.
 
-<h4 align="center">Nickname</h4> 
-<p align="center">A user has a public nickname that they can change as they please. This is what other users see when they search for people with the available skills they want.</p>
+#### Nickname 
+ * A user has a public nickname that they can change as they please. This is what other users see when they search for people with the available skills they want.
 
-<h4 align="center">AccountName</h4>
-<p align="center">A user has only one account name that is tied to their skill information. This can be hidden from the public. Can only be set on account creation.</p>
+#### Skill
+ * An action that a user can take in the real world to accomplish a goal.
 
-<h4 align="center">Skill</h4>
-<p align="center">An action that a user can take in the real world to accomplish a goal.</p>
+#### Skill Database
+ * A collection of unique skills users may browse and chose from to represent their abilities.  
 
-<h4 align="center">Skillz</h4>
-<p align="center">An awesome misuse of the plural for Skill.</p>
+#### Skillz
+ * An awesome misuse of the plural for Skill.
 
-<h4 align="center">Browse</h4>
-<p align="center">To look through a list of skills or User profiles</p>
+#### System
+ * The automated infrastructure of the application. Provides navigation framework, returns search results, updates UI and changes profile information pending user input.
+
+#### User
+ * A person who uses the app to communicate, trade and offer up their skills to other users.
+
+## Related Applications
+ * There are many applications someone can use to trade anything they want. Both [Kijiji](http://www.kijiji.ca/h-edmonton/1700203) and [Craigslist](http://edmonton.craigslist.ca/) have enormous inventories, but it can be frustrating to wade through the many offerings to find something you want. 
+ * There are many different kinds of swapping apps already [available](http://www.moneycrashers.com/best-bartering-swapping-websites/#skills) online. However most are used for tangibles: books, clothes, stock, art, and etc. 
+ * Of the few skill trading sites we've found, they generally have little or no mobile support. [Swapaskill](http://www.swapaskill.com/) and [Tribe.net](http://www.tribe.net/welcome) are two such sites. 
