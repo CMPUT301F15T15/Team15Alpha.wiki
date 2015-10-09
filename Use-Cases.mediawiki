@@ -1,3 +1,70 @@
+==Login==
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''1. CreateAccount'''
+|-
+|
+''Participating Actors: '' User<br>
+''Goal: '' User creates an account on the app.<br>
+''Trigger: '' Opens up an unconfigured app<br>
+''Precondition: '' User does not have an account<br>
+''Postcondition: '' User has an account<br>
+|-
+|Basic Flow:
+ 1. User opens app.
+ 2. System prompts for username, email and password with message “Your username 
+    is permanent and attached to your account.”
+ 3. User inputs string for username.
+ 4. User inputs string for email.
+ 5. User inputs string for password.
+ 6. User reinputs password screen to check accuracy
+ 7. System creates account.
+|-
+|''Exceptions: '' 
+ 3. Username is already taken or contains profanity
+ 3.1 System prompts user for new username 
+ 4. Email is invalid 
+ 4.1 System prompts user for new email
+ 6. Passwords do not match
+ 6.1 System prompts to re-input password
+|-
+|''Qualities:'' The account is created quickly with all relevant information. 
+|-
+|''Constraints:''  None
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''1. CreateAccount'''
+|-
+|
+''Participating Actors: '' User<br>
+''Goal: '' User logs in to an account on the app.<br>
+''Trigger: '' Opens up a configured app<br>
+''Precondition: '' User has an account<br>
+''Postcondition: '' User can access data in an account<br>
+
+|-
+|Basic Flow:
+ 1. User opens app.
+ 2. System prompts user for email and password.
+ 3. User inputs email.
+ 4. User inputs password.
+ 5. System logs in
+|-
+|''Exceptions: '' 
+ 3. Email is not associated with an account
+ 3.1 System prompts user to type in valid email
+ 4. Password is incorrect
+ 4.1 System prompts user to type in correct email.
+|-
+|''Qualities:'' Log in is quick and efficient. 
+|-
+|''Constraints:''  None
+|- 
+|}
+
 ==Inventory==
 
 {| 
