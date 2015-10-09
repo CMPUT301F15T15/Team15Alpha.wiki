@@ -1,17 +1,21 @@
+#Login
+1. Users are able to create accounts. 
+2. Users are able to log in to pre-existing accounts
+
 #Inventory
 
-1. User should be able to add and remove skills from the database to their profile.
-1. User should be able to modify details of skills they have added to their profile.
-1. User should be able to able to view their skills and a description of them.
-1. User should be able to set visibility of skills on their profile. These skills can still be used to trade but should not be publicly search-able.
-1. User skills should be listed in a hierarchy of types for easy discovery.
-1. User should be able to easily search for relevant skills without complicated navigation, and add them to their profile.
+1. Users are able to add and remove skills from the database to their profile.
+1. Users are able to modify details of skills they have added to their profile.
+1. Users are be able to able to view their skills and a description of them.
+1. Users are able to set visibility of skills on their profile. These skills can still be used to trade but should not be publicly search-able.
+1. Users skills are listed in a hierarchy of types for easy discovery.
+1. Users are be able to easily search for relevant skills without complicated navigation, and add them to their profile.
 
 #Friends
 
 1. Users are able to add and remove friends.
-1. Users are able to block other users.
 1. User should be able to upload a picture to serve of their avatars. User should also be able to change this picture.
+1. Users are able to block other users.
 1. User should be able to set the location and contact information that appears on their profile.
 1. Users are able to browse the profiles of other users including friends.
 
@@ -20,7 +24,6 @@
 1. Users are able to browse the inventories of their friends.
 1. Users are able to search/browse the inventories of their friends by category.
 1. Users are able to search/browse the inventories of their friends by textual query.
-1. Users are able to view any publicly shared skills from their friends.
 
 #Trade with friends
 
