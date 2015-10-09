@@ -518,11 +518,11 @@ Trigger:  User selects “Browse Skillz Users” <br>
 | align="left" style="background:#f0f0f0;"|'''3. AcceptTradeRequest'''
 |-
 |
-''Participating Actors: '' User, Friend of user
-''Goal: '' User accepts a trade request.
-''Trigger: '' A user clicks the “Accept” button while viewing a trade.
-''Precondition: '' User must have an existing account and be logged in. User must have a friend. User must have had a trade initiated with them. User must be online.
-''Postcondition: '' The user has accepted a trade request.
+''Participating Actors: '' User, Friend of user<br>
+''Goal: '' User accepts a trade request.<br>
+''Trigger: '' A user clicks the “Accept” button while viewing a trade.<br>
+''Precondition: '' User must have an existing account and be logged in. User must have a friend. User must have had a trade initiated with them. User must be online.<br>
+''Postcondition: '' The user has accepted a trade request.<br>
 |-
 |''Basic Flow:''
  1. User clicks “Accept” button.
