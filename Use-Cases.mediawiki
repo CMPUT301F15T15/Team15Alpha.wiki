@@ -592,7 +592,7 @@ Trigger:  User selects “Browse Skillz Users” <br>
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''6. DeleteTradeRequest'''
+| align="left" style="background:#f0f0f0;"|'''6. DeleteActiveTradeRequest'''
 |-
 |
 ''Participating Actors: '' User, friend of user<br>
@@ -619,7 +619,7 @@ Trigger:  User selects “Browse Skillz Users” <br>
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''7. EditTradeRequest'''
+| align="left" style="background:#f0f0f0;"|'''7. EditActiveTradeRequest'''
 |-
 |
 ''Participating Actors: '' User, friend of user <br>
