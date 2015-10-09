@@ -380,7 +380,7 @@ Trigger:  User selects “Browse Skillz Users” <br>
 |- 
 |}
 
-==Photographs of Skills
+==Photographs of Skills==
 
 {| 
 |-
