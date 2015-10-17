@@ -1,8 +1,8 @@
-* WHAT NEEDS TO BE SEPARATED *
-Add/Remove Skills => Add Skills + Remove Skills
-Add/Remove Friends => Add Friends + Remove Friends
-Attach/View/Delete/Retake Photo (ActionsForPhotos) => Do I really have to spell it out?
-Change Email/Location/Password(Configure Profile Details)
+# WHAT NEEDS TO BE SEPARATED
+* Add/Remove Skills => Add Skills + Remove Skills
+* Add/Remove Friends => Add Friends + Remove Friends
+* Attach/View/Delete/Retake Photo (ActionsForPhotos) => Do I really have to spell it out?
+* Change Email/Location/Password(Configure Profile Details)
 
 ==Login==
 {| 
