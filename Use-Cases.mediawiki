@@ -1,3 +1,9 @@
+* WHAT NEEDS TO BE SEPARATED *
+Add/Remove Skills => Add Skills + Remove Skills
+Add/Remove Friends => Add Friends + Remove Friends
+Attach/View/Delete/Retake Photo (ActionsForPhotos) => Do I really have to spell it out?
+Change Email/Location/Password(Configure Profile Details)
+
 ==Login==
 {| 
 |-
@@ -320,18 +326,18 @@
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''3. SetChangeLocationContactInfo'''
+| align="left" style="background:#f0f0f0;"|'''3. SetLocationContactInfo'''
 |-
 |
 ''Participating Actors: '' User<br> 
-''Goal: ''User is able to add/change their location and contact information<br>
+''Goal: ''User is able to change their location and contact information<br>
 ''Trigger: '' User selects “Browse Skillz Users”<br>
 ''Precondition: '' User must have an internet connection<br>
 ''Postcondition: '' On success, the User is prompted to change location and contact details.<br>
 |-
 |''Basic Flow: ''
  1. User selects “Edit Profile” 
- 2. User selects “Set/Change Location”
+ 2. User selects “Set Location”
  3. System prompts User for a string
  4. Location is changed
  5. User selects “Change Contact Information”
@@ -868,7 +874,7 @@ Uploaded photos should be persistent (stored in database)
 |-
 |
 ''Participating Actors: '' Profile(primary), User <br>
-''Goal: ''  The Profile changes nickname, password and email<br>
+''Goal: ''  The Profile can change nickname, password and email<br>
 ''Trigger: ''  Press ‘Edit Profile’ in settings<br>
 ''Precondition: ''  The User must have an existing account<br>
 ''Postcondition: ''  On success, the User is prompted to change nickname, password and email. <br>
@@ -945,12 +951,12 @@ Uploaded photos should be persistent (stored in database)
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''3. AddChangeProfileAvatar'''
+| align="left" style="background:#f0f0f0;"|'''3. ChangeProfileAvatar'''
 |-
 |
 ''Participating Actors:''  Profile(primary), User<br>
-''Goal: '' Able to add and change avatar picture<br>
-''Trigger: '' Select “add friend” or “remove friend” in Profile of friend selected<br>
+''Goal: '' Able to change avatar picture<br>
+''Trigger: '' Select “Edit Picture" in User's Profile<br>
 ''Precondition: '' The User must have an existing account<br>
 ''Postcondition: '' New or altered picture is displayed on User profile<br>
 |-
