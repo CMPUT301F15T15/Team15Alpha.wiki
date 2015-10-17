@@ -1,4 +1,4 @@
-# WHAT NEEDS TO BE SEPARATED
+<h1> WHAT NEEDS TO BE SEPARATED</h1>
 * Add/Remove Skills => Add Skills + Remove Skills
 * Add/Remove Friends => Add Friends + Remove Friends
 * Attach/View/Delete/Retake Photo (ActionsForPhotos) => Do I really have to spell it out?
