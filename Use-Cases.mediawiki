@@ -1003,8 +1003,9 @@ Uploaded photos should be persistent (stored in database)
  3. Picture size exceeds limit
  3.1 System displays error message and remains at 3
 |-
-|''Qualities:''  System should accept common picture file types (.jpg, .img, ect…) up to size 2MB
+| ''Qualities:''  System should accept common picture file types (.jpg, .img, ect…) up to size 2MB
 |-
-|''Constraints:'' Users must have internet connectivity to add/change avatar picture.
+| ''Constraints:''  Users must have internet connectivity to add/change avatar picture.
 |- 
 |}
+
