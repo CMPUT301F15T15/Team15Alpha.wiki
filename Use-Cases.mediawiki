@@ -74,7 +74,7 @@
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''3. AddSkillz'''
+| align="left" style="background:#f0f0f0;"|'''1. AddSkillz'''
 |-
 |
 ''Participating Actors:''  User, System<br>
@@ -98,7 +98,7 @@
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''4. RemoveSkillz'''
+| align="left" style="background:#f0f0f0;"|'''2. RemoveSkillz'''
 |-
 |
 ''Participating Actors:''  User, System<br>
@@ -124,7 +124,7 @@
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''5. ModifySkillDetails'''
+| align="left" style="background:#f0f0f0;"|'''3. ModifySkillDetails'''
 |-
 |
 ''Participating Actors:''  User, System<br>
@@ -158,7 +158,7 @@
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''6. ExamineSkills'''
+| align="left" style="background:#f0f0f0;"|'''4. ExamineSkills'''
 |-
 |
 ''Participating Actors:''  User, System<br>
@@ -186,7 +186,7 @@
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''7. ChangeSkillVisibility'''
+| align="left" style="background:#f0f0f0;"|'''5. ChangeSkillVisibility'''
 |-
 |
 ''Participating Actors: '' User, System<br>
@@ -215,7 +215,7 @@
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''8. SortSkillsByCategory'''
+| align="left" style="background:#f0f0f0;"|'''6. SortSkillsByCategory'''
 |-
 |
 ''Participating Actors: '' User, System<br>
@@ -243,7 +243,7 @@
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''9. SearchSkillsByCategory'''
+| align="left" style="background:#f0f0f0;"|'''7. SearchSkillsByCategory'''
 |-
 |
 ''Participating Actors: '' User, System<br>
