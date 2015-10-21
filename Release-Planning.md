@@ -1,9 +1,9 @@
 The general layout the major use cases and user stories that need to be done for project part 4, and what will be deferred until later for project part 5. This plan will likely evolve and will be maintained up-to-date in this wiki. 
 
-Development Begins _October, Friday the 23_.
+Development Begins _October, Friday the 23rd_.
 
 ## Skillz step 1:
-To be completed by: _October, Tuesday the 20_
+To be completed by: _October, Tuesday the 20th_<br>
 Summary of goals:
 * A database exists for users
 * The app should now be persistent
@@ -13,7 +13,7 @@ Use Cases required to complete goals:
 * User logs in to an account on the app
 
 ## Skillz step 2:
-To be completed by: _October, Saturday the 31_
+To be completed by: _October, Saturday the 31st_<br>
 Summary of goals:
 * Users can communicate with one another and add/remove friends
 * Users can browse skills and profiles
@@ -35,8 +35,8 @@ Use Cases required to complete goals:
 - Able to add and change avatar picture
 
 
-## Skillz step 3 TO BE COMPLETED FOR PART 4 HAND-IN (November 6th):
-To be completed by: _November, Friday the 6_
+## Skillz step 3 TO BE COMPLETED FOR PART 4 HAND-IN:
+To be completed by: _November, Friday the 6th_<br>
 Summary of goals:
 * Users can offer or request a _skill_
 * Users can initiate and complete trades
@@ -81,5 +81,4 @@ Use cases required to complete goals:
 - Make inventory changes while offline that will be pushed the next time they are online
 - Able to make trade requests while offline that will be sent to another User when online
 - Able to browse the inventories of friends that they previously looked at while offline.
-
 
