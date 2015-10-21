@@ -55,6 +55,7 @@ Use Cases required to complete goals:
 - User browses all past and current trades involving them
 
 ## Skillz step 4:
+To be completed by: _November, Sunday the 15th_<br>
 Summary of goals:
 * Users can browse and find skills in an efficient way
 * Users can block other users
@@ -71,7 +72,8 @@ Use Cases required to complete goals:
 - Disable photo downloads and manually choose inventory photos to download.
 - User creates a counter offer for a trade request
 
-## Mad Skillz step 5 DONE FOR FINAL PRODUCT TO HAND IN (November 30th):
+## Mad Skillz step 5 DONE FOR FINAL PRODUCT TO HAND IN:
+To be completed by: _November, Monday the 30th_<br>
 Summary of goals:
 * Users can reset a lost password
 * Users can access limited functionality of the app offline
