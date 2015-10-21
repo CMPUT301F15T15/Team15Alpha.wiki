@@ -982,6 +982,7 @@ Uploaded photos should be persistent (stored in database)
 |- 
 |}
 
+
 {| 
 |-
 | align="left" style="background:#f0f0f0;"|'''3. ChangeProfileAvatar'''
@@ -989,7 +990,7 @@ Uploaded photos should be persistent (stored in database)
 |
 ''Participating Actors:''  Profile(primary), User<br>
 ''Goal: '' Able to change avatar picture<br>
-''Trigger: '' Select “Edit Picture" in User's Profile<br>
+''Trigger: '' Select 'Edit Picture' in User's Profile<br>
 ''Precondition: '' The User must have an existing account<br>
 ''Postcondition: '' New or altered picture is displayed on User profile<br>
 |-
