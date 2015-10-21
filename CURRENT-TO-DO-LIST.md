@@ -8,7 +8,7 @@ Will be updated as Milestones are completed.
       Inventory
       main Search screen(users, skills, offers, requests)
     
--Edit the use cases in the wiki list and split the ones with too many use cases
+- Edit the use cases in the wiki list and split the ones with too many use cases
 
 # Group 1
 
