@@ -1,1 +1,17 @@
-pls
+Git instructions for our project:
+
+1) Fork the CMPUT301F15T15/Team15Alpha  repo into your own, then git clone that wherever you want
+
+then do from your local fork in terminal:
+2) git remote add upstream <link for CMPUT301F15T15/Team15Alpha>
+
+whenever you are working on something you can make a branch from that fork for your current thing you're working on that is an updated copy of what is in CMPUT301F15T15/Team15Alpha master that you can work on locally in your branch by doing this:
+
+	3) git checkout upstream/master -b <new branch name>
+
+Then you can create pull requests **from github GUI page only** in the CMPUT301F15T15/Team15Alpha  page **via button click (create pull request button)**. Make the pull request from your branch on your Fork.... then once that is pulled and up to date you can delete that branch from your terminal:
+4) git branch -D <branch name>
+
+5) and make a new one again via step 3.... so return to step 3
+
+ NOTE: if you ever want your FORK to be up to date with the master in our main Team15Alpha the only way apparently is to delete your FORK completely and re-do steps 1 and 2.
