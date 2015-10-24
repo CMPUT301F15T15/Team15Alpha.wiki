@@ -15,4 +15,3 @@ At the top of EVERY class detail the purposes of the class.
 
 Have old branches and need to get ahold of the current new master thing? 
 Nuke it, clone and enjoy.
-![](http://gdn9.com/userfiles/image/2011/September/tiny-tots-1024x640.jpg)
