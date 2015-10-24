@@ -8,3 +8,5 @@ Comment! Comment! Comment! With each commit!
 Commenting method:
 Something at the top of every method, not necessarily DETAILED what is going on unless it is EXTREMELY complicated (then do a double slash (//) commenting).
 At the top of EVERY class detail the purposes of the class. 
+
+![](http://imgur.com/NG56Dcn)
