@@ -3,10 +3,10 @@ Open images in a new tab for larger size
 ## Storyboard: Logging in, Browse Users, Add Friend and Make a Trade
 ![StoryBoardBrowseSkillsAddFriend](https://github.com/CMPUT301F15T15/Team15Alpha/blob/master/docs/UI-Mockups/Storyboard.png)
 
+This story board goes through a "Login", "Search", "Make a Friend" and "Make a trade" use cases. 
+
 ## Login Screen
 <img src="https://github.com/CMPUT301F15T15/Team15Alpha/blob/master/docs/UI-Mockups/LoginScreen.png" width="250">
-
-This story board goes through a "Login", "Search", "Make a Friend" and "Make a trade" use cases. 
 
 Text Fields:
 * Username
