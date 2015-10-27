@@ -30,7 +30,7 @@ Then you can create pull requests **from github GUI page only** in the CMPUT301F
 
 5) and make a new one again via step 3.... so return to step 3
 
- NOTE: if you ever want your FORK to be up to date with the master in our main Team15Alpha the only way apparently is to delete your FORK completely and re-do steps 1 and 2.
+NOTE: If you want to get your fork up to date with master in the main repo, see this link for a tutorial on how to do that: https://help.github.com/articles/syncing-a-fork/. You don't necessarily need to though because the method above will keep your branches up to date and avoid unnecessary merge commits.
 
 Tips to save time:
 
