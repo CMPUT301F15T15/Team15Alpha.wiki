@@ -12,7 +12,7 @@ Examples of situations where a pull request isn't absolutely necessary:
 
 Git instructions for our project:
 
-1) Fork the CMPUT301F15T15/Team15Alpha  repo into your own, then git clone that wherever you want
+1) Fork the CMPUT301F15T15/Team15Alpha repo into your own, then git clone that wherever you want
 
 then do from your local fork in terminal:
 
@@ -32,3 +32,6 @@ Then you can create pull requests **from github GUI page only** in the CMPUT301F
 
  NOTE: if you ever want your FORK to be up to date with the master in our main Team15Alpha the only way apparently is to delete your FORK completely and re-do steps 1 and 2.
 
+Tips to save time:
+
+* If you upload your ssh public keys to github you don't need to enter your username or password, only the ssh key password (which can be blank if you want!) when you push. The key file can be found at ```~/.ssh/id_rsa.pub``` and can be uploaded to github at https://github.com/settings/ssh. If you don't have a key file already, just run ```ssh-keygen``` to generate one. Note that when you clone a repo, you will need to use the SSH version of the clone link in order for this to actually change anything.
