@@ -1,3 +1,15 @@
+First determine if you actually need to submit a pull request. Examples where you MUST use a pull request:
+
+* Added/edited/deleted code
+* Made changes to project structure
+* Made major changes to documentation
+
+Examples of situations where a pull request isn't absolutely necessary:
+
+* Fixed a typo
+* Made a very small (< 3 lines) change to formatting or something which does not affect logic
+* Other small minor things, which no one could possibly object to (use discretion)
+
 Git instructions for our project:
 
 1) Fork the CMPUT301F15T15/Team15Alpha  repo into your own, then git clone that wherever you want
