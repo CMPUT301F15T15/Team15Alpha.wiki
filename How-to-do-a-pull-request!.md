@@ -35,3 +35,5 @@ NOTE: If you want to get your fork up to date with master in the main repo, see 
 Tips to save time:
 
 * If you upload your ssh public keys to github you don't need to enter your username or password, only the ssh key password (which can be blank if you want!) when you push. The key file can be found at ```~/.ssh/id_rsa.pub``` and can be uploaded to github at https://github.com/settings/ssh. If you don't have a key file already, just run ```ssh-keygen``` to generate one. Note that when you clone a repo, you will need to use the SSH version of the clone link in order for this to actually change anything.
+
+* If you want, you can do it on your github http://www.hpique.com/2013/09/updating-a-fork-directly-from-github/ laziness for the win!
