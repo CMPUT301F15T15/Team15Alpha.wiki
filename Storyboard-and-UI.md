@@ -86,7 +86,7 @@ Buttons:
 * Finish: Sends the trade request to the recipient
 
 ## User Profile
-<img src="https://github.com/CMPUT301F15T15/Team15Alpha/blob/master/docs/UI-Mockups/UserInventory.png" width="250">
+<img src="https://github.com/CMPUT301F15T15/Team15Alpha/blob/master/docs/UI-Mockups/UserProfile.png" width="250">
 
 Picture:
 * User Icon: A user's chosen avatar to represent them in the applications
