@@ -31,3 +31,5 @@ To connect to the locally installed ES server,
 >getRequestBuilder.setFields(new String[]{"name"});
 >GetResponse response = getRequestBuilder.execute().actionGet();
 >String name = response.field("name").getValue().toString();
+
+This is mostly from this [site](http://www.javacodegeeks.com/2013/04/getting-started-with-elasticsearch.html)
