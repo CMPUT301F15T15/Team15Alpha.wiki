@@ -33,3 +33,6 @@ To connect to the locally installed ES server,
 >String name = response.field("name").getValue().toString();
 
 This is mostly from [this site](http://www.javacodegeeks.com/2013/04/getting-started-with-elasticsearch.html).
+
+And is [Jest](https://github.com/searchbox-io/Jest) the API we should use?
+- More on this later.
