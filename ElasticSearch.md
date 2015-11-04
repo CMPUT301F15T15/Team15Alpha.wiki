@@ -1,0 +1,25 @@
+//Create Client
+Settings settings = ImmutableSettings.settingsBuilder().put("cluster.name", "localtestsearch").build();
+TransportClient transportClient = new TransportClient(settings);
+transportClient = transportClient.addTransportAddress(new InetSocketTransportAddress("localhost", 9300));
+return (Client) transportClient;
+ 
+//Create Index and set settings and mappings
+ 
+CreateIndexRequestBuilder createIndexRequestBuilder = client.admin().indices().prepareCreate(indexName);
+createIndexRequestBuilder.execute().actionGet();
+ 
+//Add documents
+IndexRequestBuilder indexRequestBuilder = client().prepareIndex(indexName, documentType, documentId);
+//build json object
+XContentBuilder contentBuilder = jsonBuilder().startObject().prettyPrint();
+contentBuilder.field("name", "jai");
+contentBuilder.stopObject();
+indexRequestBuilder.setSource(contentBuilder);
+IndexResponse response = indexRequestBuilder .execute().actionGet();
+ 
+//Get document
+GetRequestBuilder getRequestBuilder = client().prepareGet(indexName, type, id);
+getRequestBuilder.setFields(new String[]{"name"});
+GetResponse response = getRequestBuilder.execute().actionGet();
+String name = response.field("name").getValue().toString();
