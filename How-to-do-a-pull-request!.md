@@ -31,7 +31,10 @@ Then you can create pull requests **from github GUI page only** in the CMPUT301F
 5) and make a new one again via step 3.... so return to step 3
 
 NOTE: If you want to get your fork up to date with master in the main repo, see this link for a tutorial on how to do that: https://help.github.com/articles/syncing-a-fork/. You don't necessarily need to though because the method above will keep your branches up to date and avoid unnecessary merge commits.
-In short can do this: git pull CMPUT301F15T15 < where you want it to update in your fork >
+In short can do this: 
+
+    4) git pull upstream master
+
 
 Tips to save time:
 
