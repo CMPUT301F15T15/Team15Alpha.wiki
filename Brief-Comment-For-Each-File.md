@@ -1,4 +1,4 @@
-ChangeList: 
+## ChangeList: 
  * What is life without change?
  * I don't know, I am not a philosopher. Please don't ask me. Please... :(
  *
@@ -24,7 +24,7 @@ ChangeList:
 
 
 
-EditSkillActivity:
+## EditSkillActivity:
  * Our application is based off of the notion of facilitating the entire process of one user
  * being able to offer another user a skill. They make a trade from one user to another user
  * through our application.
@@ -47,7 +47,7 @@ EditSkillActivity:
  * come to life.
 
 
-EditTradeActivity:
+## EditTradeActivity:
  * Since trading is THE major selling point of this application it would only make sense for
  * us to actually be able to modify the trades that we are actually using in this application.
  * Trades are their own object (Please go to that class in order to see all of the details and
@@ -60,7 +60,7 @@ EditTradeActivity:
  * somehow figure out a way to interact with it!" Buttons, UI, layouts... this is all essential
  * for any sort of decent user experience. Without it we are in trouble! Big... big trouble!
 
-Elastic: 
+## Elastic: 
  * Suppose we have an application where it is useful for us to transfer data between users.
  * Suppose we want this data to also be maintained indefinately even if every user in the world
  * turned off their devices and / or deleted their application.
@@ -78,7 +78,7 @@ Elastic:
  * the path of this application is actually doing in this class right here and right now.
  
 
-FriendsList:
+## FriendsList:
  * In an application that is based upon users trading skills with other users... does it not
  * make complete sense to have some sort of list that is assocaited with all of the users
  * that this user is correlated with? This is what this FriendsList class is all about! Put
@@ -95,7 +95,7 @@ FriendsList:
  * to commit all of their changes to their friendslists to the database.
  
 
-GetResponse:
+## GetResponse:
  * Elastic returns a bunch of meta data along with the actual data we want. This is a wrapper
  * around meta data that allows returns in responses.
  *
@@ -105,13 +105,13 @@ GetResponse:
  *
  * Meta data is evil. ALL ATTRIBUTES LISTED HERE
 
-HalfTrade:
+## HalfTrade:
  * We're going to have half a trade involved in this class. Our application is completely
  * dedicated around various users trading their skills to one another, similarily to the trade
  * class we're going to have this class focus ESPECIALLY on each half of the trade that is going
  * on at any given point of time!
 
-ID:
+## ID:
  * BEFORE I EVEN BEGIN: This is a GENERAL ID THAT IS USED FOR
  * 1: USERS
  * 2: TRADES
@@ -131,7 +131,7 @@ ID:
  * is going to be the arbitrarily assigned id of the user. This is not something that we exactly
  * want the user to care about, this is something that the application is going to care about.
  
-Image:
+## Image:
  * So our program is core on trades, and profiles and users. Users have profiles and there is a
  * very clear way to make their profiles and their offers (of skills) more lucrative, exciting,
  * cool and overall appleaing...
@@ -140,7 +140,7 @@ Image:
  * their application and select an image (or upload a new one!) where they will be making an
  * image class.
 
-InactiveTradeException:
+## InactiveTradeException:
  * In this application we can have many sorts of exceptions,
  * it is our goal to handle these exceptions in the best way possible. And so we personally
  * went out of our own ways to make a specific exception for inactive trades!
@@ -148,7 +148,7 @@ InactiveTradeException:
  * our particular ways of tackling the problems of an inactive trade! :)
  
 
-Inventory:
+## Inventory:
  * This is going to be the class where we have the inventory and all of it's associated functions
  * that a user will have all clumped together into one coherent object.
  * This object will have a set of attributes that are related to the inventory such as an
@@ -156,7 +156,7 @@ Inventory:
  * This object will be method centric, where most of the object will be dealing with manipulating
  * a truckload of functionality throughout the rest of the objects present within the application.
 
-InventoryActivity:
+## InventoryActivity:
  * We want users to interact with our application, it just makes things a lot easier when
  * we have a proper functioning framework that the user can mindlessly use without neeeding to worry
  * and fret about using seemingly esoterric code. Therefore we have activities provided to us
@@ -167,13 +167,13 @@ InventoryActivity:
  * appropriate and managable format!
 
 
-Local:
+## Local:
  * In our application it is going to be essential for local saves to be incorporated through
  * some sort of mecahnsm, this class, the local class is going to be what we're actually
  * going to utilize in order to achieve this end.
 
 
-LocalPersistentObject:
+## LocalPersistentObject:
  * When we want to have something saved locally this is going to be the class instantiated
  * through the application. This is going to be the entire process of making the local save
  * within the actual device of the user and then things will be alright afterwards.
@@ -184,14 +184,14 @@ LocalPersistentObject:
  *
  * The methods are truly just traditional getters and setters in typical java fashion.
 
-MainActivity:
+## MainActivity:
  * We want an android framework that will support the ability for the user to interact
  * with our application in a very logical and easy way. So we're going to create an activity
  * that is associated with just the activities with the user. This activity is going to be
  * associated purely with the entire skill description process that the user will need to interact
  * with through our application.
 
-Notification:
+## Notification:
  * This is going to be an interface in this program for the entire framework of notifications.
  * We may have many sorts of notifications that all vary throughout this application, it is our
  * goal here with this interface to (as is the goal of most interfaces) create a structural
@@ -201,7 +201,7 @@ Notification:
  * This, like most interfaces, acts as a contract promising any class that implements this
  * interface WILL have these methods listed below.
 
-NullImage:
+## NullImage:
  * A profile is the visible representation of any particular user of our application, this is the
  * particular method in where the other users of the application will learn more about this user
  * and will decide if they wish to pursue a trade or to deny a trade or change/modify a trade with
@@ -214,7 +214,7 @@ NullImage:
  * deleted, updated, changed and represent the user mroe appropriately upon the fly!
  
 
-Profile:
+## Profile:
  * A profile is the visible representation of any particular user of our application, this is the
  * particular method in where the other users of the application will learn more about this user
  * and will decide if they wish to pursue a trade or to deny a trade or change/modify a trade with
@@ -227,29 +227,29 @@ Profile:
  * deleted, updated, changed and represent the user mroe appropriately upon the fly!
  
 
-ProfileActivity:
+## ProfileActivity:
  * We want an android framework that will support the ability for the user to interact
  * with our application in a very logical and easy way. So we're going to create an activity
  * that is associated with just the activities with the user. This activity is going to be
  * associated purely with the profile process that the user will need to interact
  * with through our application.
 
-SearchResponse:
+## SearchResponse:
 
-SearchScreenActivity:
+## SearchScreenActivity:
  * We want an android framework that will support the ability for the user to interact
  * with our application in a very logical and easy way. So we're going to create an activity
  * that is associated with just the activities with the user. This activity is going to be
  * associated purely with the entire search activity process that the user will need to interact
  * with through our application.
 
-SimpleHTTPClient:
+## SimpleHTTPClient:
  * In this application we're making use of elasticsearch as our database. This class
  * in particular is going to be dealing with everything to do with the actual HTTP internet
  * dealings of our application and facilitates the use of elastic search in our application.
  
 
-Skill:
+## Skill:
  * A skill represents something that a person can do. In this application we have skills as the
  * primary element surrounding the entire purpose of why a user would want to obtain this app.
  * Therefore it is critical that we store details on that particular skill in an easy to access,
@@ -260,14 +260,14 @@ Skill:
  * (assumedly) fashion. We maintain proper encapsulation of these details through making these
  * attributes all private and giving getter/setter methods (very traditional).
 
-SkillDescriptionActivity:
+## SkillDescriptionActivity:
  * We want an android framework that will support the ability for the user to interact
  * with our application in a very logical and easy way. So we're going to create an activity
  * that is associated with just the activities with the user. This activity is going to be
  * associated purely with the entire skill description process that the user will need to interact
  * with through our application.
 
-Trade:
+## Trade:
  * Trades are the core element of our application. Without the ability to create new trade
  * objects this application would become absolutely pointless. Trades are how the users interact
  * with one another and are the main driving and drawing appeal for the users to actually
@@ -282,20 +282,20 @@ Trade:
  * ability to obtain the current actors in the trade (object of trade), get offers, set (new counter
  * offers) offers, set if accepted or declined or if it is even still active or not!
 
-TradeList:
+## TradeList:
  * We have a trade list as one of the core features within our application. Users in our application
  * are all going to (ideally) have the goal in which case they want to trade skills with one another
  * this list is going to be THE focus of the class/object that facilitates this entire process
  * of trading with other users!
 
-TradeRequestActivity:
+## TradeRequestActivity:
  * We want an android framework that will support the ability for the user to interact
  * with our application in a very logical and easy way. So we're going to create an activity
  * that is associated with just the activities with the user. This activity is going to be
  * associated purely with the entire trade request process that the user will need to interact with
  * through our application.
 
-User:
+## User:
  * I suppose it might make quite a fascinating piece of contemporary art in which case we make
  * an application that is based around users without actually having any users present within
  * the application/.
@@ -315,15 +315,15 @@ User:
  * very simple easy access reference throughout the rest of the program to access anything
  * related to this user. Life is simple, enjoy! :)
 
-UserAlreadyExistsException:
+## UserAlreadyExistsException:
  * Suppose we have the very very dastardly case in which we have a user attempt to
- * register themselves as a user that we actually already have within out databse. This is a massive big big big problem
+ * register themselves as a user that we actually already have within out databse. This is a massive big big big       *problem
  * ad then we have the problem being addressed
  * by raising an exception. In particular this exception. This is going to be our defense mechanism
  * against having multiple users attempt to register as something such as
  * the username "XxXXXxXXxXxxXLegolasXxXxXx23248484Zx" or something obscene.
 
-UserDatabase:
+## UserDatabase:
  * A user database is going to be the object that is going to be a massive force in this
  * application. This is the massive heaving beast of a class that will be burdened with a great
  * deal of functionality associated directly with the database itself. In order for this to
