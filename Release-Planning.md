@@ -62,6 +62,7 @@ Summary of goals:
 * Users can choose to turn off automatic download of inventory photos
 * Users can make counter-offers to trade requests
 
+
 Use Cases required to complete goals:
 - To browse/filter Friend’s inventory by category
 - To browse/filter Friend’s inventory by text query
@@ -75,7 +76,14 @@ Use Cases required to complete goals:
 ## Mad Skillz step 5 DONE FOR FINAL PRODUCT TO HAND IN:
 To be completed by: _November, Monday the 30th_<br>
 Summary of goals:
-* Users can reset a lost password
+* Make more pretty
+* Fix heinous bugs that infest things (buttons for example)
+* email functionalities
+* new surprise (whatever that is)
+* fix user interactions so they can trade, etc.
+* fix UML
+* complete all documentation and update it (javadocs, use cases, etc)
+* update milestones
 * Users can access limited functionality of the app offline
 
 Use cases required to complete goals:
