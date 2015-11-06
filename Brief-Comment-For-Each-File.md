@@ -1,3 +1,7 @@
+Here is a comprehensive brief description for every file within our application.
+This is done in order that the files appear within the project itself.
+Please ignore asterix/dots. Consider the entire block below the header (of the file name) to be one single entity all related to that header.
+
 ## ChangeList: 
  * What is life without change?
  * I don't know, I am not a philosopher. Please don't ask me. Please... :(
