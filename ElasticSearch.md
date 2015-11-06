@@ -36,3 +36,12 @@ This is mostly from [this site](http://www.javacodegeeks.com/2013/04/getting-sta
 
 And is [Jest](https://github.com/searchbox-io/Jest) the API we should use?
 - More on this later.
+
+
+## Developer of Elastic Search: Shay Banon
+https://nl.linkedin.com/in/shaybanon
+
+## License: Apache 2 License
+http://www.apache.org/licenses/LICENSE-2.0
+
+
