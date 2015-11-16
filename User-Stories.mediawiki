@@ -10,19 +10,21 @@
 * Users are able to set visibility of skills on their profile. These skills can still be used to trade but should not be publicly search-able.
 * Users skills are listed in a hierarchy of types for easy discovery.
 * Users are be able to easily search for relevant skills without complicated navigation, and add them to their profile.
+* Users are able to clone another user's skills, if they have them or slight modifications of.
 
 ==Friends==
 
 * Users are able to add and remove friends.
 * Users are able to block other users.
 * User should be able to set the location and contact information that appears on their profile.
- Users are able to browse the profiles of other users including friends.
+* Users are able to browse the profiles of other users including friends.
 
 ==Browse Inventories==
 
 * Users are able to browse the inventories of their friends.
 * Users are able to search/browse the inventories of their friends by category.
 * Users are able to search/browse the inventories of their friends by textual query.
+* Users are able to see friends and users who are top Skill-traders. Top Skill-traders are users with the most successful (current, in-progress, and complete) skill trades. The more successful traders, the more top the trader.
 
 ==Trade with friends==
 
@@ -31,7 +33,9 @@
 * Users should be able to accept or decline a trade, and if declined, offer a counter trade.
 * Users should be able to edit or delete trades that they initiated.
 * Users should be notified if both parties accept a trade, and the notification should contain all relevant information to carry out the trade.
-* Users should be able to browse all past and current trades including them, including those that were not completed.
+* Users should be able to browse all past and current trades including them, including those that were not completed (in progress trades).
+* To all users, a trade is considered current and in-progress when the skill is borrowed
+* Users can set a trade to complete after the skill trade event has happened, the skill is now available again.
 
 ==Photographs of Items==
 
@@ -49,3 +53,10 @@
 * User should be able to change their nickname, password and email.
 * User should be able to reset a lost password.
 * User should be able to upload a picture to serve of their avatars. User should also be able to change this picture.
+
+==Location==
+
+* Users should be able to specifically edit the geolocation of each individual skill for trade
+* Users should be able use the GPS to determine their geolocation
+* Users should be able to search for skills near their current location (GPS or Lat/long).
+* Users can have a default geolocation (Lat/Long) that will be assigned to their skills.
