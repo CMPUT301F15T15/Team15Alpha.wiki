@@ -9,6 +9,9 @@ For reference for now and to be fleshed out with more terms as needed: The gloss
 ##### Browse
  * To look through a list of skills or User profiles.
 
+##### Borrow
+ * A skill is borrowed when the skill trade is still in progress. When the trade is complete the skill is no longer borrowed and can be borrowed by another user.
+
 ##### Category
  * A category is a general description of a variety of skills so that a user may narrow down a large number of skills for convenience. For example: the skill Bake Cupcakes and Make Soup would both be under the Cooking category.
 
