@@ -1,7 +1,3 @@
-<h1> WHAT NEEDS TO BE SEPARATED</h1>
-* Attach/View/Delete/Retake Photo (ActionsForPhotos) => Do I really have to spell it out?
-* Change Email/Location/Password(Configure Profile Details)
-
 ==Login==
 {| 
 |-
