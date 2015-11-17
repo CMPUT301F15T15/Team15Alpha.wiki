@@ -15,7 +15,6 @@
 ==Friends==
 
 * Users are able to add and remove friends.
-* Users are able to block other users.
 * User should be able to set the location and contact information that appears on their profile.
 * Users are able to browse the profiles of other users including friends.
 
