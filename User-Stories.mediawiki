@@ -33,8 +33,7 @@
 * Users should be able to edit or delete trades that they initiated.
 * Users should be notified if both parties accept a trade, and the notification should contain all relevant information to carry out the trade.
 * Users should be able to browse all past and current trades including them, including those that were not completed (in progress trades).
-* To all users, a trade is considered current and in-progress when the skill is borrowed
-* Users can set a trade to complete after the skill trade event has happened, the skill is now available again.
+* Users can set a trade to complete after the skill trade event has happened, otherwise it is set to "in progress"
 
 ==Photographs of Items==
 
