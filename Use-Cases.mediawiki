@@ -799,117 +799,6 @@ Uploaded photos should be persistent (stored in database)
 |- 
 |}
 
-==Item Geolocation==
-
-{| 
-|-
-| align="left" style="background:#f0f0f0;"|'''1. Default Geolocation'''
-|-
-|
-''Participating Actors: ''User<br>
-''Goal: ''User can have a default geolocation (Lat/Long) that will be assigned to their skills<br>
-''Trigger: ''Add a new skill <br>
-''Precondition: ''The default location is set up in profile<br>
-''Postcondition: ''Any added skills have a default location assigned<br>
-
-|-
-|''Basic Flow:''
- 1. User presses ‘Edit Profile’
- 2. User selects ‘edit geolocation’’
- 3. User enters their geolocation in Lat/Lon format that will also be assigned to their skills.
- 4. User returns to profile
- 5. User selects “inventory” from their profile
- 6. User selects “add new skilll” 
- 7. User inputs skill details, but no location
- 8. User presses “save”
- 9. System assigns default location to each new skill
-|-
-|''Exceptions: '' 
- 3. Geolocation format incorrect
-|-
-|''Qualities:'' None. 
-|-
-|''Constraints:''   Users must have internet connectivity for this change to be updated for both users to see.
-|- 
-|}
-
-{| 
-|-
-| align="left" style="background:#f0f0f0;"|'''2. Specific Geolocation'''
-|-
-|
-''Participating Actors: ''User <br>
-''Goal: ''User can specifically edit the geolocation of each individual skill for trade<br>
-''Trigger: ''Select “location” in the screen for the specific skill<br>
-''Precondition: ''The Skill must already exist and have a default location<br>
-''Postcondition: ''The Skill geolocation is updated<br>
-
-|-
-|''Basic Flow:''
- 1. User presses ‘Edit Skill’
- 2. User selects ‘location’’
- 3. User enters new geolocation in Lat/Lon format
- 4. System updates the Skill location
-|-
-|''Exceptions: '' 
- 3. Geolocation format incorrect
-|-
-|''Qualities:'' None. 
-|-
-|''Constraints:''   Users must have internet connectivity for this change to be updated for both users to see.
-|- 
-|}
-
-{| 
-|-
-| align="left" style="background:#f0f0f0;"|'''3. GPS Geolocation'''
-|-
-|
-''Participating Actors: ''User<br>
-''Goal: ''User can use the GPS to determine their geolocation.<br>
-''Trigger: ''Select “get my location” in the search screen for skills<br>
-''Precondition: ''GPS must be turned on<br>
-''Postcondition: ''The User’s current geolocation is returned at the top of the screen<br>
-|-
-|''Basic Flow:''
- 1. User presses ‘Browse Skills’ from main menu
- 2. User selects ‘get my location’’
- 3. System updates the user location at the top of the screen
-|-
-|''Exceptions: '' 
- 2. GPS not enabled.
-|-
-|''Qualities:'' None. 
-|-
-|''Constraints:'' Users must have allowed GPS to access their location
-|- 
-|}
-
-{| 
-|-
-| align="left" style="background:#f0f0f0;"|'''2. GPS Search'''
-|-
-|
-''Participating Actors: ''User<br>
-''Goal: ''User can search for items near my current location (GPS or Lat/long)<br>
-''Trigger: ''Select location in the drop down refine menu in the search screen for skills<br>
-''Precondition: ''GPS must be turned on and airplane mode turned off<br>
-''Postcondition: ''The skills closest to User location are listed at the top of the list <br>
-|-
-|''Basic Flow:''
- 1. User presses ‘Browse Skills’ from main menu
- 2. User selects ‘refine’ drop down menu
- 3. User selects ‘location’ from the options
- 4. System displays skills ordered by closest location to user’s location
-|-
-|''Exceptions: '' 
- 3.  GPS not enabled.
-|-
-|''Qualities:'' None. 
-|-
-|''Constraints:''   Users must have allowed GPS to access their location
-|- 
-|}
 
 ==Offline Behavior==
 
@@ -1064,5 +953,116 @@ Uploaded photos should be persistent (stored in database)
 |- 
 |}
 
+==Item Geolocation==
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''1. Default Geolocation'''
+|-
+|
+''Participating Actors: ''User<br>
+''Goal: ''User can have a default geolocation (Lat/Long) that will be assigned to their skills<br>
+''Trigger: ''Add a new skill <br>
+''Precondition: ''The default location is set up in profile<br>
+''Postcondition: ''Any added skills have a default location assigned<br>
+
+|-
+|''Basic Flow:''
+ 1. User presses ‘Edit Profile’
+ 2. User selects ‘edit geolocation’’
+ 3. User enters their geolocation in Lat/Lon format that will also be assigned to their skills.
+ 4. User returns to profile
+ 5. User selects “inventory” from their profile
+ 6. User selects “add new skilll” 
+ 7. User inputs skill details, but no location
+ 8. User presses “save”
+ 9. System assigns default location to each new skill
+|-
+|''Exceptions: '' 
+ 3. Geolocation format incorrect
+|-
+|''Qualities:'' None. 
+|-
+|''Constraints:''   Users must have internet connectivity for this change to be updated for both users to see.
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''2. Specific Geolocation'''
+|-
+|
+''Participating Actors: ''User <br>
+''Goal: ''User can specifically edit the geolocation of each individual skill for trade<br>
+''Trigger: ''Select “location” in the screen for the specific skill<br>
+''Precondition: ''The Skill must already exist and have a default location<br>
+''Postcondition: ''The Skill geolocation is updated<br>
+
+|-
+|''Basic Flow:''
+ 1. User presses ‘Edit Skill’
+ 2. User selects ‘location’’
+ 3. User enters new geolocation in Lat/Lon format
+ 4. System updates the Skill location
+|-
+|''Exceptions: '' 
+ 3. Geolocation format incorrect
+|-
+|''Qualities:'' None. 
+|-
+|''Constraints:''   Users must have internet connectivity for this change to be updated for both users to see.
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''3. GPS Geolocation'''
+|-
+|
+''Participating Actors: ''User<br>
+''Goal: ''User can use the GPS to determine their geolocation.<br>
+''Trigger: ''Select “get my location” in the search screen for skills<br>
+''Precondition: ''GPS must be turned on<br>
+''Postcondition: ''The User’s current geolocation is returned at the top of the screen<br>
+|-
+|''Basic Flow:''
+ 1. User presses ‘Browse Skills’ from main menu
+ 2. User selects ‘get my location’’
+ 3. System updates the user location at the top of the screen
+|-
+|''Exceptions: '' 
+ 2. GPS not enabled.
+|-
+|''Qualities:'' None. 
+|-
+|''Constraints:'' Users must have allowed GPS to access their location
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''2. GPS Search'''
+|-
+|
+''Participating Actors: ''User<br>
+''Goal: ''User can search for items near my current location (GPS or Lat/long)<br>
+''Trigger: ''Select location in the drop down refine menu in the search screen for skills<br>
+''Precondition: ''GPS must be turned on and airplane mode turned off<br>
+''Postcondition: ''The skills closest to User location are listed at the top of the list <br>
+|-
+|''Basic Flow:''
+ 1. User presses ‘Browse Skills’ from main menu
+ 2. User selects ‘refine’ drop down menu
+ 3. User selects ‘location’ from the options
+ 4. System displays skills ordered by closest location to user’s location
+|-
+|''Exceptions: '' 
+ 3.  GPS not enabled.
+|-
+|''Qualities:'' None. 
+|-
+|''Constraints:''   Users must have allowed GPS to access their location
+|- 
+|}
 
 
