@@ -12,55 +12,18 @@
 |-
 |Basic Flow:
  1. User opens app.
- 2. System prompts user to input a username, email and password 
-    along with the message “Your username is permanent and attached 
-    to your account.”
+ 2. System prompts user to input a username and email.
  3. User inputs string for username.
  4. User inputs string for email.
- 5. User inputs string for password.
- 6. User reinputs password screen to check accuracy
- 7. System creates account.
+ 5. System creates account.
 |-
 |''Exceptions: '' 
  3. Username is already taken or contains profanity
  3.1 System prompts user for new username <br>
  4. Email is invalid 
  4.1 System prompts user for new email<br>
- 6. Passwords do not match
- 6.1 System prompts to re-input password
 |-
 |''Qualities:'' The account is created quickly with all relevant information. 
-|-
-|''Constraints:''  None
-|- 
-|}
-
-{| 
-|-
-| align="left" style="background:#f0f0f0;"|'''2. Login'''
-|-
-|
-''Participating Actors: '' User<br>
-''Goal: '' User logs in to an account on the app.<br>
-''Trigger: '' Opens up a configured app<br>
-''Precondition: '' User has an account<br>
-''Postcondition: '' User can access data in an account<br>
-
-|-
-|Basic Flow:
- 1. User opens app.
- 2. System prompts user for email and password.
- 3. User inputs email.
- 4. User inputs password.
- 5. System logs in
-|-
-|''Exceptions: '' 
- 3. Email is not associated with an account
- 3.1 System prompts user to type in valid email<br>
- 4. Password is incorrect
- 4.1 System prompts user to type in correct email.
-|-
-|''Qualities:'' Log in is quick and efficient. 
 |-
 |''Constraints:''  None
 |- 
@@ -79,11 +42,12 @@
 ''Precondition:''  The User must have connected online to the database at least once.<br>
 ''Postcondition:''  The User’s inventory of skills is modified to reflect desired changes.<br>
 |-
-| ''Basic Flow:''
+|''Basic Flow:''
  1. User selects “Browse Skills” from the main menu. 
  2. System returns scrollable list of all skillz.
  3. User selects the “Add Skill” button next to a desired skill.
- 4. Skill is added to the User’s profile. |-
+ 4. Skill is added to the User’s profile. 
+|-
 | ''Exceptions:'' None
 |-
 | ''Qualities:''  System should respond within 2 seconds. 
@@ -98,7 +62,7 @@
 |-
 |
 ''Participating Actors:''  User, System<br>
-''Goal:''  User can remove skills from their profile from the system database.<br>
+''Goal:''  User can remove skills from their profile.<br>
 ''Trigger:''  Select ‘Remove Skill’ in the inventory. <br>
 ''Precondition:''  The User must have connected online to the database at least once and have a skill.<br>
 ''Postcondition:''  The User’s skill is removed.<br>
@@ -283,7 +247,7 @@
  2. User A selects “add friend”
  3. System forwards request to User B
  4. System displays pop-up message to User A that a request has been sent
- 5. System displays pop-up message to User B for next time they’re online
+ 5. System displays notification to User B for next time they’re online
  6. User B selects “accept friend request” or “decline”
  7.a If “accept friend request” selected: 
  7.a.1 System updates both Users’ lists of “My Friends”
@@ -330,32 +294,7 @@
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''3. BlockUser'''
-|-
-|
-''Participating Actors: '' User A, User B<br>
-''Goal: '' User A is able to block User B<br>
-''Trigger: '' Select “Block” of User B<br>
-''Precondition: '' User A must have an existing account and be logged in with internet connection.<br>
-''Postcondition: '' User B no longer has access to any of User A’s profile information and cannot interact with User A through the Skillz application.<br>
-|-
-|''Basic Flow: ''
- 1. User A selects “Block User” from User B’s profile view
- 2. User B should no longer be able to view or interact with User A
-|-
-|''Exceptions: '' 
- 1.  User B is already blocked
- 1.1 System displays error message and remains at 3
-|-
-|''Qualities:''  System should respond within 2 seconds to User block request
-|-
-|''Constraints:'' Users must have internet connectivity and be logged in.
-|- 
-|}
-
-{| 
-|-
-| align="left" style="background:#f0f0f0;"|'''4. SetLocationContactInfo'''
+| align="left" style="background:#f0f0f0;"|'''3. SetLocationContactInfo'''
 |-
 |
 ''Participating Actors: '' User<br> 
@@ -378,7 +317,7 @@
  3.1 System displays error message
  3.2 System remains at 3
 |-
-|''Qualities:''  System should respond within 2 seconds to User block request. Uploaded photos should be persistent (stored in database)
+|''Qualities:''  Changes should be made within 2 seconds.
 |-
 |''Constraints:''  Users must have internet connectivity and be logged in. Location verification for valid entries that exist only are allowed.
 |- 
@@ -396,13 +335,13 @@ Trigger:  User selects “Browse Skillz Users” <br>
 ''Postcondition: ''  User can scroll through and view all profiles of other Users <br>
 |-
 |''Basic Flow: ''
- 1. User selects “Browse Skillz Users” 
+ 1. User selects “Browse Users” 
  2. All User names, avatars, key skills are now displayed
  3. User selects individual Users to view profile
 |-
 |''Exceptions: '' None
 |-
-|''Qualities:''  System should respond within 2 seconds to User block request
+|''Qualities:''  System should respond within 2 seconds.
 |-
 |''Constraints:''  Users must have internet connectivity
 |- 
@@ -743,6 +682,59 @@ Trigger:  User selects “Browse Skillz Users” <br>
 |- 
 |}
 
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''10. Borrowing'''
+|-
+|
+''Participating Actors: ''   User (owner of skill)<br>
+''Goal: ''   User can set a trade to complete when the borrower has received the skill and the trade is complete<br>
+''Trigger: ''   Select “complete” in the current trade screen<br>
+''Precondition: ''   The User must have an existing trade<br>
+''Postcondition: ''   Trade is now marked as complete<br>
+|-
+|''Basic Flow:''
+ 1. User presses ‘Edit Trade’
+ 2. User presses ‘complete’
+ 3. System updates trade status
+|-
+|''Exceptions: '' 
+ 2. Trade already complete
+|-
+|''Qualities:'' None. 
+|-
+|''Constraints:'' Users must have internet connectivity for this change to be updated for both users to see.
+|- 
+|}
+
+==Top Traders==
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''1. Top Trader'''
+|-
+|
+''Participating Actors: ''User<br>
+''Goal: ''User can see friends and users who are top-traders. Top traders are users with the most successful (current, in-progress, and complete) trades. <br>
+''Trigger: ''Select browse users from main screen<br>
+''Precondition: ''none<br>
+''Postcondition: ''Users are by default listed by order of Top Traders<br>
+|-
+|''Basic Flow:''
+ 1. User presses ‘Browse Users’ from main menu
+ 2. System displays users by order of their Top Trader status
+ OR
+ 1. User selects ‘refine’ drop down menu from the Browse Users screen
+ 2. User selects ‘Top Traders’ from the options
+|-
+|''Exceptions: '' 
+ None
+|-
+|''Qualities:'' None. 
+|-
+|''Constraints:'' Top Traders must have permitted their profiles to be publicly viewable to be displayed if not on the current User’s friend list.
+|- 
+|}
 
 ==Photographs of Skills==
 
@@ -808,6 +800,117 @@ Uploaded photos should be persistent (stored in database)
 |- 
 |}
 
+==Item Geolocation==
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''1. Default Geolocation'''
+|-
+|
+''Participating Actors: ''User<br>
+''Goal: ''User can have a default geolocation (Lat/Long) that will be assigned to their skills<br>
+''Trigger: ''Add a new skill <br>
+''Precondition: ''The default location is set up in profile<br>
+''Postcondition: ''Any added skills have a default location assigned<br>
+
+|-
+|''Basic Flow:''
+ 1. User presses ‘Edit Profile’
+ 2. User selects ‘edit geolocation’’
+ 3. User enters their geolocation in Lat/Lon format that will also be assigned to their skills.
+ 4. User returns to profile
+ 5. User selects “inventory” from their profile
+ 6. User selects “add new skilll” 
+ 7. User inputs skill details, but no location
+ 8. User presses “save”
+ 9. System assigns default location to each new skill
+|-
+|''Exceptions: '' 
+ 3. Geolocation format incorrect
+|-
+|''Qualities:'' None. 
+|-
+|''Constraints:''   Users must have internet connectivity for this change to be updated for both users to see.
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''2. Specific Geolocation'''
+|-
+|
+''Participating Actors: ''User <br>
+''Goal: ''User can specifically edit the geolocation of each individual skill for trade<br>
+''Trigger: ''Select “location” in the screen for the specific skill<br>
+''Precondition: ''The Skill must already exist and have a default location<br>
+''Postcondition: ''The Skill geolocation is updated<br>
+
+|-
+|''Basic Flow:''
+ 1. User presses ‘Edit Skill’
+ 2. User selects ‘location’’
+ 3. User enters new geolocation in Lat/Lon format
+ 4. System updates the Skill location
+|-
+|''Exceptions: '' 
+ 3. Geolocation format incorrect
+|-
+|''Qualities:'' None. 
+|-
+|''Constraints:''   Users must have internet connectivity for this change to be updated for both users to see.
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''3. GPS Geolocation'''
+|-
+|
+''Participating Actors: ''User<br>
+''Goal: ''User can use the GPS to determine their geolocation.<br>
+''Trigger: ''Select “get my location” in the search screen for skills<br>
+''Precondition: ''GPS must be turned on<br>
+''Postcondition: ''The User’s current geolocation is returned at the top of the screen<br>
+|-
+|''Basic Flow:''
+ 1. User presses ‘Browse Skills’ from main menu
+ 2. User selects ‘get my location’’
+ 3. System updates the user location at the top of the screen
+|-
+|''Exceptions: '' 
+ 2. GPS not enabled.
+|-
+|''Qualities:'' None. 
+|-
+|''Constraints:'' Users must have allowed GPS to access their location
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''2. GPS Search'''
+|-
+|
+''Participating Actors: ''User<br>
+''Goal: ''User can search for items near my current location (GPS or Lat/long)<br>
+''Trigger: ''Select location in the drop down refine menu in the search screen for skills<br>
+''Precondition: ''GPS must be turned on and airplane mode turned off<br>
+''Postcondition: ''The skills closest to User location are listed at the top of the list <br>
+|-
+|''Basic Flow:''
+ 1. User presses ‘Browse Skills’ from main menu
+ 2. User selects ‘refine’ drop down menu
+ 3. User selects ‘location’ from the options
+ 4. System displays skills ordered by closest location to user’s location
+|-
+|''Exceptions: '' 
+ 3.  GPS not enabled.
+|-
+|''Qualities:'' None. 
+|-
+|''Constraints:''   Users must have allowed GPS to access their location
+|- 
+|}
 
 ==Offline Behavior==
 
@@ -913,30 +1016,20 @@ Uploaded photos should be persistent (stored in database)
  2. User presses ‘Change Nickname’
  3. System prompts User for String
  4. Nickname is changed
- 5. User presses ‘Change Password’
- 6. System prompts User for Current Password
- 7. System prompts User for String
- 8. Password is changed
- 9. User presses ‘Change E-mail Address’
- 10. System prompts User for String
- 11. E-mail is changed
+ 5. User presses ‘Change E-mail Address’
+ 6. System prompts User for String
+ 7. E-mail is changed
 |-
 |''Exceptions: '' 
  3 New nickname string is too long
  3.1 System displays error
  3.2 System stays at step 3<br>
- 6.Wrong password entered
- 6.1 System displays error
- 6.2 System stays at step 6<br>
- 7. New password string is too long
+ 7. New email string is too long
  7.1 System displays error
- 7.2 System stays at step 7<br>
- 10. New email string is too long
- 10.1 System displays error
- 10.2 System stays at step 10
- 10.a New email string is not a valid e-mail
- 10.1a System displays error
- 10.2a System stays at step 10
+ 7.2 System stays at step 7
+ 7.a New email string is not a valid e-mail
+ 7.1a System displays error
+ 7.2a System stays at step 7
 |-
 | ''Qualities:''  System responds immediately and all changes are persistent, whether online or not.
 |-
@@ -945,43 +1038,9 @@ Uploaded photos should be persistent (stored in database)
 |- 
 |}
 
-
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''2. ResetPassword'''
-|-
-|
-''Participating Actors: '' Profile(primary), User<br>
-''Goal: ''  Reset a lost password<br>
-''Trigger: ''  Press ‘Forgot password?’<br>
-''Precondition: ''  User must have an account<br>
-''Postcondition: ''  Password must be changed.<br>
-|-
-|''Basic Flow: ''
- 1. User presses ‘Forgot password?’ at login screen
- 2. System sends User current password by e-mail
- 3. System prompts User for Current Password
- 4. System prompts User for String
- 5. Password is changed
-|-
-|''Exceptions: '' 
- 3. Wrong password entered
- 3.1 System displays error
- 3.2 System returns to login screen (at step 1)<br>
- 4. New password string is too long
- 4.1 System displays error
- 4.2 System stays at step 4
-|-
-| ''Qualities:''  System responds immediately and all changes are persistent.
-|-
-| ''Constraints:''  Must update the main User database, User must have access to e-mail.
-|- 
-|}
-
-
-{| 
-|-
-| align="left" style="background:#f0f0f0;"|'''3. ChangeProfileAvatar'''
+| align="left" style="background:#f0f0f0;"|'''2. ChangeProfileAvatar'''
 |-
 |
 ''Participating Actors:''  Profile(primary), User<br>
@@ -1005,4 +1064,6 @@ Uploaded photos should be persistent (stored in database)
 | ''Constraints:''  Users must have internet connectivity to add/change avatar picture.
 |- 
 |}
+
+
 
