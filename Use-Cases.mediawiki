@@ -894,7 +894,7 @@ Uploaded photos should be persistent (stored in database)
 |-
 |
 ''Participating Actors: '' Profile(primary), User <br>
-''Goal: ''  The Profile can change nickname, password and email<br>
+''Goal: ''  The Profile can change username and email<br>
 ''Trigger: ''  Press ‘Edit Profile’ in settings<br>
 ''Precondition: ''  The User must have an existing account<br>
 ''Postcondition: ''  On success, the User is prompted to change nickname, password and email. <br>
@@ -970,7 +970,8 @@ Uploaded photos should be persistent (stored in database)
 |''Basic Flow:''
  1. User presses ‘Edit Profile’
  2. User selects ‘edit geolocation’’
- 3. User enters their geolocation in Lat/Lon format that will also be assigned to their skills.
+ 3. User enters their geolocation in Lat/Lon format that will also be assigned 
+    to their skills.
  4. User returns to profile
  5. User selects “inventory” from their profile
  6. User selects “add new skilll” 
