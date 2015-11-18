@@ -428,6 +428,33 @@ Trigger:  User selects “Browse Skillz Users” <br>
 |- 
 |}
 
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''4. TopTrader'''
+|-
+|
+''Participating Actors: ''User<br>
+''Goal: ''User can see friends and users who are top-traders. Top traders are users with the most successful (current, in-progress, and complete) trades. <br>
+''Trigger: ''Select browse users from main screen<br>
+''Precondition: ''none<br>
+''Postcondition: ''Users are by default listed by order of Top Traders<br>
+|-
+|''Basic Flow:''
+ 1. User presses ‘Browse Users’ from main menu
+ 2. System displays users by order of their Top Trader status
+ OR
+ 1. User selects ‘refine’ drop down menu from the Browse Users screen
+ 2. User selects ‘Top Traders’ from the options
+|-
+|''Exceptions: '' None
+|-
+|''Qualities:'' None. 
+|-
+|''Constraints:'' Top Traders must have permitted their profiles to be publicly viewable to be displayed if not on the current User’s friend list.
+|- 
+|}
+
+
 ==Trade With Friends==
 
 {| 
@@ -707,33 +734,6 @@ Trigger:  User selects “Browse Skillz Users” <br>
 |- 
 |}
 
-==Top Traders==
-
-{| 
-|-
-| align="left" style="background:#f0f0f0;"|'''1. Top Trader'''
-|-
-|
-''Participating Actors: ''User<br>
-''Goal: ''User can see friends and users who are top-traders. Top traders are users with the most successful (current, in-progress, and complete) trades. <br>
-''Trigger: ''Select browse users from main screen<br>
-''Precondition: ''none<br>
-''Postcondition: ''Users are by default listed by order of Top Traders<br>
-|-
-|''Basic Flow:''
- 1. User presses ‘Browse Users’ from main menu
- 2. System displays users by order of their Top Trader status
- OR
- 1. User selects ‘refine’ drop down menu from the Browse Users screen
- 2. User selects ‘Top Traders’ from the options
-|-
-|''Exceptions: '' None
-|-
-|''Qualities:'' None. 
-|-
-|''Constraints:'' Top Traders must have permitted their profiles to be publicly viewable to be displayed if not on the current User’s friend list.
-|- 
-|}
 
 ==Photographs of Skills==
 
