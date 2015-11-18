@@ -727,8 +727,7 @@ Trigger:  User selects “Browse Skillz Users” <br>
  1. User selects ‘refine’ drop down menu from the Browse Users screen
  2. User selects ‘Top Traders’ from the options
 |-
-|''Exceptions: '' 
- None
+|''Exceptions: '' None
 |-
 |''Qualities:'' None. 
 |-
