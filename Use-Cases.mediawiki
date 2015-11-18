@@ -663,7 +663,7 @@ Trigger:  User selects “Browse Skillz Users” <br>
 |Basic Flow:
  1. System notifies user that a trade has been accepted by both users 
     involved.
- 2. User dismisses notification
+ 2. Details of the trade are emailed to both users.
 |-
 |''Exceptions: '' None
 |-
