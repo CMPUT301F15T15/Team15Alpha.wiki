@@ -240,24 +240,15 @@
 ''Goal: ''  Able to add friends<br>
 ''Trigger: ''  Select “Add Friend” selected<br>
 ''Precondition: ''  Connection to internet and currently viewing a profile of a non-friend<br>
-''Postcondition: ''  New friend request is sent if adding and list of User’s friends is updated<br>
+''Postcondition: ''  New Friend is added and list of User’s friends is updated<br>
 |-
 |''Basic Flow: ''
  1. User A is viewing profile of User B
  2. User A selects “add friend”
  3. System forwards request to User B
- 4. System displays pop-up message to User A that a request has been sent
- 5. System displays notification to User B for next time they’re online
- 6. User B selects “accept friend request” or “decline”
- 7.a If “accept friend request” selected: 
- 7.a.1 System updates both Users’ lists of “My Friends”
- 7.a.2 2 System sends notification to User A “Friend request accepted”
- 7.a.3 User A can view User B’s full profile and User B can view User A’s 
-       full profile
- 7.b If “decline”:   
- 7.b.1  System removes “add friend” option on that User B’s profile for User 
-        A
- 7.b.1  System returns to 1
+ 4. System updates Users A’s list of “My Friends”
+ 5. User A can make a trade request to User B now
+ 6. System updates "add friend" button to be "remove friend"
 |-
 |''Exceptions: '' None
 |-
