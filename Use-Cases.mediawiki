@@ -203,7 +203,7 @@
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''7. SearchSkillsByCategory'''
+| align="left" style="background:#f0f0f0;"|'''7. SearchSkillsByCategoryOrText'''
 |-
 |
 ''Participating Actors: '' User, System<br>
