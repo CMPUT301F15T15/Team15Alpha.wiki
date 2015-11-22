@@ -267,13 +267,13 @@
 ''Goal: ''  Able to remove friends<br>
 ''Trigger: ''  Select “Remove Friend” in Profile of friend selected<br>
 ''Precondition: ''  Connection to internet and currently viewing a profile of a friend<br>
-''Postcondition: ''  New friend request is sent if adding and list of User’s friends is updated<br>
+''Postcondition: ''  Friend is removed from User's friend list and User can no longer make trade requests to them<br>
 |-
 |''Basic Flow: ''
  1. User A is viewing profile of User B
  2. User A selects “remove friend”
- 3. System updates both Users’ lists of “My Friends”
- 4. User A and User B can now only view public profiles of each other
+ 3. System updates Users A’s list of “My Friends”
+ 4. User A can no longer initiate a trade request with User B
 |-
 |''Exceptions: '' None
 |-
@@ -292,7 +292,7 @@
 ''Goal: ''User is able to change their location and contact information<br>
 ''Trigger: '' User selects “Browse Skillz Users”<br>
 ''Precondition: '' User must have an internet connection<br>
-''Postcondition: '' On success, the User is prompted to change location and contact details.<br>
+''Postcondition: '' On success, the User has changed location and contact details.<br>
 |-
 |''Basic Flow: ''
  1. User selects “Edit Profile” 
@@ -487,7 +487,7 @@ Trigger:  User selects “Browse Skillz Users” <br>
 |-
 |
 ''Participating Actors: '' User, Friend of user<br>
-''Goal: '' User is notified of of any trade initiated with them by a friend<br>
+''Goal: '' User is notified of any trade initiated with them by a friend<br>
 ''Trigger: '' A friend initiates a trade with a user<br>
 ''Precondition: '' User must have an existing account and be logged in. User must have a friend.<br>
 ''Postcondition: '' The user has been notified of the trade request.<br>
