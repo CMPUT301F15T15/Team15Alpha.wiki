@@ -379,7 +379,7 @@ Trigger:  User selects “Browse Skillz Users” <br>
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''2. FilterFriendByCategory'''
+| align="left" style="background:#f0f0f0;"|'''2. FilterFriendInventoryByCategory'''
 |-
 |
 ''Participating Actors: '' User, Friend(Another User)<br>
@@ -405,7 +405,7 @@ Trigger:  User selects “Browse Skillz Users” <br>
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''3. FilterFriendByText'''
+| align="left" style="background:#f0f0f0;"|'''3. FilterFriendInventoryByText'''
 |-
 |
 ''Participating Actors: '' User, Friend(Another User)<br>
