@@ -289,24 +289,19 @@
 |-
 |
 ''Participating Actors: '' User<br> 
-''Goal: ''User is able to change their location and contact information<br>
+''Goal: ''User is able to change their contact information<br>
 ''Trigger: '' User selects “Browse Skillz Users”<br>
 ''Precondition: '' User must have an internet connection<br>
 ''Postcondition: '' On success, the User has changed location and contact details.<br>
 |-
 |''Basic Flow: ''
  1. User selects “Edit Profile” 
- 2. User selects “Set Location”
+ 2. User selects “Change Contact Information”
  3. System prompts User for a string
- 4. Location is changed
- 5. User selects “Change Contact Information”
- 6. System prompts User for a string
- 7. Contact information is updated
+ 4. Contact information is updated
 |-
 |''Exceptions: ''
- 3.  Location not found
- 3.1 System displays error message
- 3.2 System remains at 3
+ none
 |-
 |''Qualities:''  Changes should be made within 2 seconds.
 |-
