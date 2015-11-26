@@ -730,7 +730,7 @@ Trigger:  User selects “Browse Skillz Users” <br>
 |
 ''Participating Actors: ''  User<br>
 ''Goal: ''  Disable photo downloads and manually choose inventory photos to download.<br>
-''Trigger: ''  Turn automatic photo downloads “Off” in settings menu<br>
+''Trigger: ''  Turn automatic photo downloads “Off” in profile <br>
 ''Precondition: ''  User must have an existing account and be logged in.<br>
 ''Postcondition: ''  On success, inventory photos have individual button options on them to download.<br>
 |-
