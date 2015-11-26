@@ -322,7 +322,7 @@ Trigger:  User selects “Browse Skillz Users” <br>
 |-
 |''Basic Flow: ''
  1. User selects “Browse Users” 
- 2. All User names, avatars, key skills are now displayed
+ 2. All User names are now displayed
  3. User selects individual Users to view profile
 |-
 |''Exceptions: '' None
@@ -909,33 +909,6 @@ Uploaded photos should be persistent (stored in database)
 |-
 | ''Constraints:''   Must eventually update the main User database.
 . 
-|- 
-|}
-
-{| 
-|-
-| align="left" style="background:#f0f0f0;"|'''2. ChangeProfileAvatar'''
-|-
-|
-''Participating Actors:''  Profile(primary), User<br>
-''Goal: '' Able to change avatar picture<br>
-''Trigger: '' Select 'Edit Picture' in User's Profile<br>
-''Precondition: '' The User must have an existing account<br>
-''Postcondition: '' New or altered picture is displayed on User profile<br>
-|-
-|''Basic Flow: ''
- 1. User presses ‘Edit Profile’
- 2. User presses ‘Edit Picture’
- 3. System prompts User to upload a picture
- 4. Avatar is updated/added
-|-
-|''Exceptions: '' 
- 3. Picture size exceeds limit
- 3.1 System displays error message and remains at 3
-|-
-| ''Qualities:''  System should accept common picture file types (.jpg, .img, ect…) up to size 2MB
-|-
-| ''Constraints:''  Users must have internet connectivity to add/change avatar picture.
 |- 
 |}
 
