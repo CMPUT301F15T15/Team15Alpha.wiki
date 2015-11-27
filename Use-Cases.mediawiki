@@ -880,30 +880,20 @@ Uploaded photos should be persistent (stored in database)
 |-
 |
 ''Participating Actors: '' Profile(primary), User <br>
-''Goal: ''  The Profile can change username and email<br>
+''Goal: ''  The Profile can change email contact info<br>
 ''Trigger: ''  Press ‘Edit Profile’ in settings<br>
 ''Precondition: ''  The User must have an existing account<br>
 ''Postcondition: ''  On success, the User is prompted to change nickname, password and email. <br>
 |-
 |''Basic Flow: ''
- 1. User presses ‘Edit Profile’
- 2. User presses ‘Change Nickname’
- 3. System prompts User for String
- 4. Nickname is changed
- 5. User presses ‘Change E-mail Address’
- 6. System prompts User for String
- 7. E-mail is changed
+ 1. User presses ‘Edit E-mail’
+ 2. System prompts User for String
+ 3. E-mail is changed
 |-
 |''Exceptions: '' 
- 3 New nickname string is too long
- 3.1 System displays error
- 3.2 System stays at step 3<br>
- 7. New email string is too long
- 7.1 System displays error
- 7.2 System stays at step 7
- 7.a New email string is not a valid e-mail
- 7.1a System displays error
- 7.2a System stays at step 7
+ 2. New email string is too long
+ 2.1 System displays error
+ 2.2 System stays at step 2
 |-
 | ''Qualities:''  System responds immediately and all changes are persistent, whether online or not.
 |-
