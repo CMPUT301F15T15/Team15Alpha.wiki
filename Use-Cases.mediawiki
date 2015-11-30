@@ -123,7 +123,7 @@
 |
 ''Participating Actors:''  User, System<br>
 ''Goal:''  User is able to look through their list of skills<br>
-''Trigger:''  Select “Profile”<br>
+''Trigger:''  Selects “User Inventory” from their profile<br>
 ''Precondition:''  Has an account, has at least one skill<br>
 ''Postcondition:''   The profile’s list of skills has been viewed. <br>
 |-
@@ -151,18 +151,21 @@
 |
 ''Participating Actors: '' User, System<br>
 ''Goal: ''  User is able to set the visibility of skills on their profile while maintaining tradability of skill<br>
-''Trigger: ''  Select “Edit Skill List”<br>
+''Trigger: ''  Select “Edit” from viewing the skill in their inventory<br>
 ''Precondition: ''  Has a skill to set the visibility of.<br>
 ''Postcondition: ''  The visibility changes are immediate and the skill is or is not viewable by other Users.<br> 
 |-
 |''Basic Flow: ''
  1. User selects “Profile”
- 2. User selects “Edit Skill List”
- 3. System returns an editable list of User’s skills.
- 4. User unchecks the “Visible” checkbox.
- 5. Skill is now invisible to other Users.
- 6. User checks the “Visible” checkbox.
- 7. Skill is now visible to other Users.
+ 2. User selects “User Inventory”
+ 3. User selects specific skill they wish to edit
+ 4. User selects "Edit" button
+ 5. System returns an editable view of this User’s skill.
+ 6. User unchecks the “Visible” checkbox.
+ 7. User selects "Save Changes"
+ 8. System updates the skill so it is not viewable to other users. 
+ 7. Skill is now invisible to other Users.
+ 
 |-
 | ''Exceptions:'' None 
 |-
