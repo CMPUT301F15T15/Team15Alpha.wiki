@@ -1,0 +1,18 @@
+Welcome to the __Team15Alpha__ wiki!
+
+==Requirements==
+[[User Stories]]
+
+[[Use Cases]]
+
+==Mockups==
+[[Storyboard and UI]]
+
+==Object Oriented Design==
+[[UML]]
+
+==Release Planning==
+[[Release Planning]]
+
+==Glossary==
+[[Glossary]]
