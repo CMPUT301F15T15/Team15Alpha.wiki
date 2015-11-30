@@ -37,16 +37,18 @@
 |-
 |
 ''Participating Actors:''  User, System<br>
-''Goal:''  User can add skillz to their profile from the system database.<br>
-''Trigger:''  Select ‘Add Skill’ on the profile. <br>
+''Goal:''  User can add skillz to their inventory from the system database.<br>
+''Trigger:''  Select ‘Add Skill’ on the inventory. <br>
 ''Precondition:''  The User must have connected online to the database at least once.<br>
 ''Postcondition:''  The User’s inventory of skills is modified to reflect desired changes.<br>
 |-
 |''Basic Flow:''
- 1. User selects “Browse Skills” from the main menu. 
+ 1. User selects “Skills” from the main menu. 
  2. System returns scrollable list of all skillz.
- 3. User selects the “Add Skill” button next to a desired skill.
- 4. Skill is added to the User’s profile. 
+ 3. User selects skill they would like to add to their inventory.
+ 4. System returns description of skill
+ 5. User selects the “Add Skill” button.
+ 6. Skill is added to the User’s inventory. 
 |-
 | ''Exceptions:'' None
 |-
@@ -62,16 +64,20 @@
 |-
 |
 ''Participating Actors:''  User, System<br>
-''Goal:''  User can remove skills from their profile.<br>
-''Trigger:''  Select ‘Remove Skill’ in the inventory. <br>
+''Goal:''  User can remove skills from their inventory.<br>
+''Trigger:''  Select ‘Remove Skill’ in the skill description. <br>
 ''Precondition:''  The User must have connected online to the database at least once and have a skill.<br>
 ''Postcondition:''  The User’s skill is removed.<br>
 |-
 | ''Basic Flow:''
- 1. User selects “Browse Skills” from the main menu. 
- 2. System returns scrollable list of all skillz.
- 3. User selects “Remove Skill” for an unwanted skill. 
- 4. Skill is removed.
+ 1. User selects “Profile” button from the navigation bar. 
+ 2. System returns the user's profile
+ 3. User selects "Inventory" button
+ 4. System returns a scrollable list of all skillz.
+ 5. User selects undesired skill.
+ 6. System returns the skill description.
+ 7. User selects “Remove Skill” button. 
+ 8. Skill is removed from inventory.
 |-
 | ''Exceptions:'' None
 |-
@@ -88,30 +94,31 @@
 |-
 |
 ''Participating Actors:''  User, System<br>
-''Goal:''  User will be able to modify the details of the skills on their profile.<br>
-''Trigger:''  Select “Edit Skill List” <br>
+''Goal:''  User will be able to modify the details of the skills in their inventory.<br>
+''Trigger:''  Select “Edit Skill” <br>
 ''Precondition:''  User must have at least one skill on their profile.<br>
 ''Postcondition:''   The skill a User edits has persistent changes. <br>
 |-
 | ''Basic Flow:''
  1. User navigates to “Profile”.
- 2. User selects “Edit Skill List”.
- 3. System returns list of editable skillz. Each has a personalized 
-    “Description”.
- 4. User inputs the new desired string into a “Description”.
- 5. System saves the new description.
+ 2. User selects "User Inventory" button
+ 4. System returns a scrollable list of all skillz.
+ 5. User selects desired skill to edit.
+ 6. System returns skill description page.
+ 7. User presses "Edit" button.
+ 8. System returns edit skill page. 
+ 9. User inputs a new skill name.
+ 10. User inputs a new skill description. 
+ 11. User selects a new category. 
+ 12. User takes a new picture. 
+ 13. User selects a new quality of skill. 
+ 14. System saves all new fields.
 |-
-| ''Exceptions:'' 
- 3 User inputs profanity or vulgarity. 
- 3.1 System prompts User to make changes to input.
- 3.2 System stays at step 3. <br>
- 3 User inputs a description that is too long.
- 3.1 System prompts User to make changes to input.
- 3.2 System stays at step 3.  
+| ''Exceptions:'' None 
 |-
-| ''Qualities:'' Text should immediately appear in the editable text box. . 
+| ''Qualities:'' Text should immediately appear in the editable text boxes. The camera should open within 2 seconds. The radio buttons should show feedback immediately. 
 |-
-| ''Constraints:''  Length of text for descriptions is under a certain number of characters. No profanity or vulgarity. 
+| ''Constraints:''  Length of text for descriptions is at most 250 characters. The skill name is at most 30 characters. 
 |- 
 |}
 
@@ -123,7 +130,7 @@
 |
 ''Participating Actors:''  User, System<br>
 ''Goal:''  User is able to look through their list of skills<br>
-''Trigger:''  Selects “User Inventory” from their profile<br>
+''Trigger:''  Selects "Inventory” from their profile<br>
 ''Precondition:''  Has an account, has at least one skill<br>
 ''Postcondition:''   The profile’s list of skills has been viewed. <br>
 |-
@@ -131,7 +138,7 @@
  1. User selects “Profile”
  2. User selects "User Inventory"
  3. User is able to scroll through the skills in inventory.
- 4. User selects a skill with a small preview of information.
+ 4. User selects a skill.
  5. System returns the full view of a skill, with its category, difficulty,  
     and custom User description.
 |-
@@ -189,17 +196,18 @@
 . 
 |-
 |''Basic Flow: ''
- 1. User adds a skill following the “Add/Remove” use case.
- 2. System updates User’s inventory.
- 3. System arranges skills by predefined types (ex: Cook Dinner
-    and Bake Cake under Food category)
- 4. User’s skills are arranged by type for easy navigation.
+ 1. User begins in the main screen by pressing the "Home" button or by
+    opening the app.
+ 2. User selects "Skillz" button
+ 3. System returns a scrollable list of skills
+ 4. User selects the "Name" drop-down menu and chooses "Category".
+ 5. System sorts the skills by alphabetical category. 
 |-
 | ''Exceptions:'' None 
 |-
-| ''Qualities: '' System updates a User’s inventory automatically upon addition/subtraction of skills.
+| ''Qualities: '' System sorts the list of skills by alphabetical category.
 |-
-| ''Constraints: '' User must have at least one skill in their profile to organize
+| ''Constraints: '' User must have at least one skill in their inventory to organize. Or there must be at least one skill in the database to sort. 
 |- 
 |}
 
@@ -211,16 +219,17 @@
 |
 ''Participating Actors: '' User, System<br>
 ''Goal: ''  User is able to easily search for relevant skills either by sorting by category or textual query.<br>
-''Trigger: ''  Select “Category” or “Enter Text” in either “Browse Skills” or “Profile” <br>
+''Trigger: ''  Select “Category” or “Enter Text” in either “Browse Skills” or “Inventory” <br>
 ''Precondition: ''  Has a skill on their profile<br>
 ''Postcondition: ''  List of skills is ordered by desired category<br>
 |-
 |''Basic Flow: ''
- 1. Selects “Browse Skills” or “Profile”
+ 1. Selects “Browse Skills” or “Profile" and "Inventory”
  2. User selects a “Category” from the drop-down menu. 
  3. System removes all but the skills related to the desired category.
  4. List of skills is now presented by relevancy to User.
- 5. User highlights the text box available in “Browse Skills” or “Profile”
+ 5. User highlights the "Search Query" text box available in “Browse Skills”
+    or “Inventory”
  6. User inputs string of desired skill
  7. System returns list of skills relevant to the input string. 
 |-
@@ -229,6 +238,35 @@
 | ''Qualities: ''  System should respond within two seconds to User constraints.
 |-
 |''Constraints: '' User must have at least one skill in profile to sort their inventory, either by category or text query. User must have accessed the database with internet connectivity at least once.
+|- 
+|}
+
+{| 
+|-
+| align="left" style="background:#f0f0f0;"|'''8. CloneSkills'''
+|-
+|
+''Participating Actors: '' User A, User B, System<br>
+''Goal: ''  User A is able clone User B's skills if they have them. They may make modifications.<br>
+''Trigger: ''  Select “Add Skill” while viewing another user's inventory <br>
+''Precondition: ''  User B a skill on their profile<br>
+''Postcondition: ''  Skill is clones to inventory<br>
+|-
+|''Basic Flow: ''
+ 1. User A selects "Users"
+ 2. System returns a list of users.
+ 3. User A selects User B.
+ 4. User A selects User B's "Inventory."
+ 5. User A selects a skill in User B's inventory
+ 6. User A selects "Add skill" 
+ 7. System adds the skills to User A's inventory.
+ 8. User A may now edit the skill following the "3. ModifySkillDetails" use case.
+|-
+| ''Exceptions:'' None 
+|-
+| ''Qualities: ''  System should respond within two seconds to User constraints.
+|-
+|''Constraints: '' User B must have at least one skill in inventory for User A to clone. User must have accessed the database with internet connectivity at least once.
 |- 
 |}
 
@@ -246,12 +284,14 @@
 ''Postcondition: ''  New Friend is added and list of User’s friends is updated<br>
 |-
 |''Basic Flow: ''
- 1. User A is viewing profile of User B
- 2. User A selects “add friend”
- 3. System forwards request to User B
- 4. System updates Users A’s list of “My Friends”
- 5. User A can make a trade request to User B now
- 6. System updates "add friend" button to be "remove friend"
+ 1. User A selects "Users" button from main page
+ 2. System returns list of users. 
+ 3. User A selects user B from the list
+ 4. System returns user B's profile. 
+ 5. User A selects “add friend”
+ 6. System updates Users A’s list of “My Friends”
+ 7. User A can make a trade request to User B now
+ 8. System updates "add friend" button to be "remove friend"
 |-
 |''Exceptions: '' None
 |-
@@ -293,14 +333,16 @@
 |
 ''Participating Actors: '' User<br> 
 ''Goal: ''User is able to change their contact information<br>
-''Trigger: '' User selects “Browse Skillz Users”<br>
+''Trigger: '' User selects “Settings” from the menu bar<br>
 ''Precondition: '' User must have an internet connection<br>
 ''Postcondition: '' On success, the User has changed location and contact details.<br>
 |-
 |''Basic Flow: ''
- 1. User selects “Edit Profile” 
- 2. User selects “Change Contact Information”
- 3. System prompts User for a string
+ 1. User selects “Settings” from the menu bar.
+ 2. System returns the settings screen.
+ 3. User inputs a new string into the "City" field
+ 4. User inputs a new string into the "Email" field
+ 5. User selects "Save Changes"
  4. Contact information is updated
 |-
 |''Exceptions: ''
@@ -314,12 +356,12 @@
 
 {| 
 |-
-| align="left" style="background:#f0f0f0;"|'''4. BrowseFriendProfile'''
+| align="left" style="background:#f0f0f0;"|'''4. BrowseUsersOrFriendsProfile'''
 |-
 |
 ''Participating Actors: ''  User  <br>
 ''Goal: ''  Able to browse the profiles of other users including friends <br>
-Trigger:  User selects “Browse Skillz Users” <br>
+Trigger:  User selects “Browse Users” <br>
 ''Precondition: ''  User must have an internet connection <br>
 ''Postcondition: ''  User can scroll through and view all profiles of other Users <br>
 |-
@@ -352,10 +394,13 @@ Trigger:  User selects “Browse Skillz Users” <br>
 
 |-
 |''Basic Flow: ''
- 1. Press the ‘Inventory’ tab in a friend’s profile
- 2. System displays that friend’s inventory
- 3. A scrollbar allows the User to view all their friend’s skills
- 4. A friend’s inventory has been browsed
+ 1. User presses "Friends" button on main screen or on "Profile"
+ 2. System returns a list of friends
+ 3. User selects a friend.
+ 4. User presses "Inventory"
+ 5. System displays that friend’s inventory
+ 6. A scrollbar allows the User to view all their friend’s skills
+ 7. A friend’s inventory has been browsed
 |-
 | ''Exceptions:''  None. (A friend must have an account, which must have an inventory)
 |-
@@ -379,7 +424,9 @@ Trigger:  User selects “Browse Skillz Users” <br>
 
 |-
 |''Basic Flow: ''
- 1. Select ‘category’ in the drop-down menu
+ 1. User selects "Friends" button on main menu.
+ 2. User selects "Inventory" on the friend's profile.
+ 2. Select a desired "category" from the "All" drop-down menu
  2. System removes all non-pertinent skills from the viewing area
  3. Friend’s inventory is now filtered by category
 |-
@@ -404,9 +451,12 @@ Trigger:  User selects “Browse Skillz Users” <br>
 ''Postcondition: ''  Friend’s skills will be filtered by a string<br>
 |-
 |''Basic Flow: ''
- 1. Enter a String in the search box
- 2. System removes all non-matching skills from the viewing area
- 3. Friend’s inventory is now filtered by text
+ 1. User selects "Friends" button on main menu.
+ 2. Select a friend. 
+ 3. User selects "Inventory" on the friend's profile.
+ 4. Enter a String in the search box
+ 5. System removes all non-matching skills from the viewing area
+ 6. Friend’s inventory is now filtered by text
 |-
 | ''Exceptions:''  None. 
 |-
@@ -429,11 +479,8 @@ Trigger:  User selects “Browse Skillz Users” <br>
 ''Postcondition: ''Users are by default listed by order of Top Traders<br>
 |-
 |''Basic Flow:''
- 1. User presses ‘Browse Users’ from main menu
- 2. System displays users by order of their Top Trader status
- OR
- 1. User selects ‘refine’ drop down menu from the Browse Users screen
- 2. User selects ‘Top Traders’ from the options
+ 1. User presses "Users" from main menu
+ 2. User selects "Top Traders" from the "Name" drop down menu
 |-
 |''Exceptions: '' None
 |-
@@ -452,24 +499,27 @@ Trigger:  User selects “Browse Skillz Users” <br>
 |-
 |
 ''Participating Actors: '' User, Friend of user<br>
-''Goal: '' User initiates a trade with one of their friends, consisting of one of their own skills and zero or more of their friends’ skills.<br>
-''Trigger: '' Select “Initiate trade” from a friend’s profile or inventory.<br>
+''Goal: '' User initiates a trade with one of their friends, consisting of zero to many of their own skills and and at least one of their friend's skills.<br>
+''Trigger: '' Select “Start trade” from a friend’s profile or inventory.<br>
 ''Precondition: '' User must have an existing account and be logged in. User must have at least one friend.<br>
 ''Postcondition: '' On success, a new trade request is initiated with the selected friend and skills.<br>
 
 |-
 |''Basic Flow: ''
- 1. User clicks an “Initiate trade” button
- 2. System prompts the user to select one of their skills to trade
- 3. User selects a skill
- 4. System prompts the user to select 0 or more of the friend’s skills 
-    to trade for
- 5. User selects 0 or more skills
+ 1. User selects "Friends" button on main menu.
+ 2. Select a friend.
+ 2. User selects "Inventory" on the friend's profile.
+ 1. User clicks the “Start trade” button
+ 2. System prompts the user to select 0 or more of their skills to trade
+ 3. User does or does not select a skill
+ 4. System prompts the user to select at least one of the friend’s skills 
+    to trade for.
+ 5. User selects 1 or more skills
  6. System creates trade request
 |-
 |''Exceptions: ''
- 2. User has no skills
- 2.1 System notifies the user that they have no skill and cannot trade
+ 2. Friend has no skills
+ 2.1 System notifies the user that their friend has no skills and cannot trade
  2.2 System leaves trading mode
 |-
 |''Qualities:''  Interface for selecting multiple skills should be intuitive. System should respond immediately since it will send the information to the server in the background once possible.
@@ -515,9 +565,12 @@ Trigger:  User selects “Browse Skillz Users” <br>
 ''Postcondition: '' The user has accepted a trade request.<br>
 |-
 |''Basic Flow:''
- 1. User clicks “Accept” button.
- 2. System confirms that trade has been accepted by the user.
- 3. System returns to previous screen.
+ 1. User selects "Trades" Button on main menu
+ 2. System returns a list of trades that are active or inactive.
+ 3. User selects a trade.
+ 4. User clicks “Accept” button.
+ 5. System confirms that trade has been accepted by the user.
+ 6. System returns to previous screen.
 |-
 |''Exceptions: '' None
 |-
@@ -540,6 +593,8 @@ Trigger:  User selects “Browse Skillz Users” <br>
 ''Postcondition: '' The user has declined a trade request.<br>
 |-
 |''Basic Flow:''
+ 1. Follow the steps of "3. AcceptTradeRequest" use case until
+    step 3.
  1. User clicks “Decline” button.
  2. System confirms that trade has been declined by the user.
  3. System returns to previous screen.
@@ -565,14 +620,19 @@ Trigger:  User selects “Browse Skillz Users” <br>
 
 |-
 |''Basic Flow:''
- 1. User clicks “Counter offer” button.
- 2. System allows the user to select zero or more of their skills to 
+ 1. Follow the steps of "3. AcceptTradeRequest" use case until
+    step 3.
+ 4. User clicks “Counter offer” button.
+ 5. Systems shows the user the Edit Skill page.
+ 5. System allows the user to select zero or more of their skills to 
     use as a counter trade
- 3. User picks zero or more of their skills
- 4. System confirms that counter offer has been created.
- 5. System returns to previous screen.
+ 6. User picks zero or more of their skills, and at least one of Friend's
+    skills.
+ 7. User selects "Send Trade" button.
+ 7. System confirms that counter offer has been created.
 |-
-|''Exceptions: '' None
+|''Exceptions: '' 
+ 
 |-
 |''Qualities:'' None
 |-
@@ -592,10 +652,9 @@ Trigger:  User selects “Browse Skillz Users” <br>
 ''Postcondition: '' The trade offer is deleted from the user’s account, as well as from the friend’s account.<br>
 |-
 |Basic Flow:
- 1. User clicks “Delete” button
- 2. System asks user to confirm deletion
- 3. User either confirms or denies deletion
- 3.1.  If deletion was denied, system returns to previous screen.
+ 1. User clicks "Trades" button from main screen.
+ 2. User selects a trade they have made
+ 3. User clicks “Delete” button
  4. System deletes trade
  5. System informs user that trade was deleted.
 |-
@@ -620,16 +679,17 @@ Trigger:  User selects “Browse Skillz Users” <br>
 
 |-
 |Basic Flow:
- 1. User clicks “Edit” button while viewing a trade
- 2. System opens view where user can change skills proposed for trade
- 3. User optionally makes changes to trade
- 4. User clicks “Submit” button
- 5. System updates trade, saving the new version in the database and 
+ 1. User clicks "Trades" button from main screen.
+ 2. User selects a trade they have made
+ 3. User clicks “Counter Offer” button while viewing a trade
+ 4. System opens view where user can change skills proposed for trade
+ 5. User optionally makes changes to trade
+ 6. User clicks “Send trade” button
+ 7. System updates trade, saving the new version in the database and 
     updating the trade on the friend’s profile as well.
- 6. Systems returns to previous screen
 |-
 |''Exceptions: '' 
- 4. User cancels edits
+ 4. User cancels edits by returning to the home screen
  4.1. System returns to previous screen without modifying trade
 |-
 |''Qualities:'' None
@@ -675,22 +735,14 @@ Trigger:  User selects “Browse Skillz Users” <br>
 
 |-
 |Basic Flow:
- 1. System displays a list of all past and current trades, starting with 
-    current trades and clearly separating the two categories.
- 2. User views list
- 3. User optionally clicks on a trade
- 3.1. System opens new view containing trade information
- 3.2. User optionally does things to the trade
- 3.3. User clicks back button
- 3.4 Goto 1
- 4. User presses back button
- 5. System returns to previous screen
+ 1. User selects "Trades" from the main screen
+ 2. System displays a list of all past and current trades, starting with 
+    current trades. Trades are shown as active or inactive. 
+ 3. User views list
 |-
 |''Exceptions: '' 
  1. User has no trades
- 1.1 System informs user that they have not been in a trade
- 1.2 User dismisses message
- 1.3 System returns to previous screen
+ 1.1 System does not s
 |-
 |''Qualities:'' None. 
 |-
@@ -738,8 +790,9 @@ Trigger:  User selects “Browse Skillz Users” <br>
 ''Postcondition: ''  On success, inventory photos have individual button options on them to download.<br>
 |-
 |''Basic Flow: ''
- 1. User clicks on “settings” from main screen
+ 1. User clicks on “Settings” from main screen
  2. User switches automatic photo downloads off
+ 3. User clicks "Save Changes"
  3. System no longer automatically shows images
 |-
 |''Exceptions: '' None
@@ -763,22 +816,21 @@ Trigger:  User selects “Browse Skillz Users” <br>
 ''Postcondition: ''  On success, the photo is replaced/enlarged/gone.<br>
 |-
 |''Basic Flow: ''
- 1. User clicks on a skill photo
- 2. System displays an enlarged photo
- 3. User selects ‘Delete’
- 4. System removes photo and replaces it with a grey rectangle
- 5. User selects ‘Attach’
- 6. System prompts User for a photo in memory
- 7. System displays new photo, enlarged
- 8. User selects ‘Retake’
- 9. System opens a photo app
- 10.User takes a photo
- 11. System displays new photo, enlarged
+ 1. User navigates to either the "Create a skill" or "Edit Skill" page
+ 2. User selects the "Take Photo" button
+ 3. User takes a photo with the photo app and either accepts or declines 
+    the photo and retakes the photo.
+ 4. System shows the photo on the page. 
+ 5. User clicks on a skill photo
+ 6. System displays a small photo on the side bar. 
+ 7. User selects ‘Delete’ icon
+ 8. System removes photo
+ 9. User selects ‘Retake’
+ 10. System opens a photo app
+ 11. User takes a photo
+ 12. System displays new photo
 |-
-|''Exceptions: ''
- 6. Invalid photo type
- 6.1 System notifies the user that they chose an invalid photo
- 6.2 System returns to step 6
+|''Exceptions: '' None
 |-
 |''Qualities:''  Other User’s photos of skillz must load within 5 seconds.
 Uploaded photos should be persistent (stored in database)
@@ -883,20 +935,18 @@ Uploaded photos should be persistent (stored in database)
 |-
 |
 ''Participating Actors: '' Profile(primary), User <br>
-''Goal: ''  The Profile can change email contact info<br>
-''Trigger: ''  Press ‘Edit Profile’ in settings<br>
+''Goal: ''  The User can change email contact info<br>
+''Trigger: ''  Press "Settings" menu button<br>
 ''Precondition: ''  The User must have an existing account<br>
-''Postcondition: ''  On success, the User is prompted to change nickname, password and email. <br>
+''Postcondition: ''  On success, the User has a new email. <br>
 |-
 |''Basic Flow: ''
- 1. User presses ‘Edit E-mail’
- 2. System prompts User for String
- 3. E-mail is changed
+ 1. User selects "Settings" from the menu bar
+ 2. User inputs a new string for the email. 
+ 3. User selects "Save Changes"
+ 4. E-mail is changed
 |-
-|''Exceptions: '' 
- 2. New email string is too long
- 2.1 System displays error
- 2.2 System stays at step 2
+|''Exceptions: '' None
 |-
 | ''Qualities:''  System responds immediately and all changes are persistent, whether online or not.
 |-
@@ -905,7 +955,8 @@ Uploaded photos should be persistent (stored in database)
 |- 
 |}
 
-==Item Geolocation==
+==Item Geolocation ==
+We've chosen Top Traders and Cloning instead of Geolocation
 
 {| 
 |-
