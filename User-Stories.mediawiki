@@ -3,12 +3,12 @@
 
 ==Inventory==
 
-# Users are able to add skills from the database to their profile
-# Users are able remove skills from their profile.
-# Users are able to modify details of skills they have added to their profile.
+# Users are able to add skills from the database to their inventory.
+# Users are able remove skills from their inventory.
+# Users are able to modify details of skills they have added to their inventory.
 # Users are be able to able to view their skills and a description of them.
 # Users are able to set visibility of skills on their profile. These skills can still be used to trade but should not be publicly search-able.
-# Users skills are listed in a hierarchy of categories for easy discovery.
+# Users skills are listed as one of ten categories for easy discovery.
 # Users are be able to easily search for relevant skills without complicated navigation, and add them to their profile.
 # Users are able to clone another user's skills, if they have them or slight modifications of.
 
