@@ -62,7 +62,6 @@ Summary of goals:
 * Users can choose to turn off automatic download of inventory photos
 * Users can make counter-offers to trade requests
 
-
 Use Cases required to complete goals:
 - To browse/filter Friend’s inventory by category
 - To browse/filter Friend’s inventory by text query
@@ -87,7 +86,6 @@ Summary of goals:
 * Users can access limited functionality of the app offline
 
 Use cases required to complete goals:
-- Reset a lost password
 - Make inventory changes while offline that will be pushed the next time they are online
 - Able to make trade requests while offline that will be sent to another User when online
 - Able to browse the inventories of friends that they previously looked at while offline.
