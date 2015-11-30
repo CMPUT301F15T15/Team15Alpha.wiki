@@ -11,6 +11,9 @@ Welcome to the __Team15Alpha__ wiki!
 ###Object Oriented Design###
  * [[UML]] - A look at our code from a high level perspective.
 
+####Reuse Statement
+* [[Reuse Statement]] - Libraries that we used in our app
+
 ###Release Planning###
  * [[Release Planning]] - Sprints for the development of the app.
 
