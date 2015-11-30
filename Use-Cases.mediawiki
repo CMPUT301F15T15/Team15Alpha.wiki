@@ -260,7 +260,8 @@
  5. User A selects a skill in User B's inventory
  6. User A selects "Add skill" 
  7. System adds the skills to User A's inventory.
- 8. User A may now edit the skill following the "3. ModifySkillDetails" use case.
+ 8. User A may now edit the skill following the "3. ModifySkillDetails" use 
+    case.
 |-
 | ''Exceptions:'' None 
 |-
@@ -631,8 +632,7 @@ Trigger:  User selects “Browse Users” <br>
  7. User selects "Send Trade" button.
  7. System confirms that counter offer has been created.
 |-
-|''Exceptions: '' 
- 
+|''Exceptions: '' None
 |-
 |''Qualities:'' None
 |-
