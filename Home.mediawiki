@@ -5,14 +5,14 @@ Welcome to the __Team15Alpha__ wiki!
 
 [[Use Cases]]
 
-'''Mockups'''
+'''Mockups'''<br>
 [[Storyboard and UI]]
 
-'''Object Oriented Design'''
+'''Object Oriented Design'''<br>
 [[UML]]
 
-'''Release Planning'''
+'''Release Planning'''<br>
 [[Release Planning]]
 
-'''Glossar'''
+'''Glossar'''<br>
 [[Glossary]]
