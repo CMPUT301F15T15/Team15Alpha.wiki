@@ -3,9 +3,6 @@ For reference for now and to be fleshed out with more terms as needed: The gloss
 ##### Administrator 
  * A user who manages the application. Responsible for adding or removing unique skills from the skill database.
 
-##### Avatar
- * A picture that a user chooses to represent them in the application. 
-
 ##### Browse
  * To look through a list of skills or User profiles.
 
@@ -17,9 +14,6 @@ For reference for now and to be fleshed out with more terms as needed: The gloss
 
 ##### Friend
  * A friend is someone a user may trade with on the application. You must be friends with someone in order to trade with them. 
-
-##### Nickname 
- * A user has a public nickname that they can change as they please. This is what other users see when they search for people with the available skills they want.
 
 ##### Notification
  * A notification is a message that is presented to the user; it details a trade request by another user. A notification may also detail a private message or a friend request made by another user. 
