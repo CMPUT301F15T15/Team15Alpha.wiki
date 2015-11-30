@@ -90,3 +90,12 @@ Use cases required to complete goals:
 - Able to make trade requests while offline that will be sent to another User when online
 - Able to browse the inventories of friends that they previously looked at while offline.
 
+##Future Planning - After November 30th
+Extra Goalz
+- Work on the extra RPG elements of the app
+- Build a better way of regulating skill quality. ie: everyone starts out as 'okay' and the more they trade that skill the better they get at it. 
+- Implement a review system so that users can judge the quality of another users skill after a trade
+- Continue improving the UI 
+- Continue refining the "Recent Activities" in the main page so they give more detailed information. 
+ 
+
