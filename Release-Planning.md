@@ -95,7 +95,9 @@ Extra Goalz
 - Work on the extra RPG elements of the app
 - Build a better way of regulating skill quality. ie: everyone starts out as 'okay' and the more they trade that skill the better they get at it. 
 - Implement a review system so that users can judge the quality of another users skill after a trade
-- Continue improving the UI 
+- Continue improving the UI
+    - Making sure that ui elements no longer overlap
+    - Fix the issue with the keyboards pushing obstructing the view
 - Continue refining the "Recent Activities" in the main page so they give more detailed information. 
  
 
